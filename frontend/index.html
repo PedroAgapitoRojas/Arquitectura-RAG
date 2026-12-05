@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Instructor de Tránsito · IA</title>
+<style>
+  :root {
+    --bg: #f8fafd;
+    --panel: #ffffff;
+    --ink: #1f2937;
+    --muted: #5f6368;
+    --line: #e2e8f0;
+    --soft: #eef3fc;
+    --soft-hover: #e2eafb;
+    --accent: #1a73e8;
+    --accent-2: #4f46e5;
+    --accent-ink: #ffffff;
+    --grad: linear-gradient(135deg, #1a73e8 0%, #4f46e5 55%, #0ea5e9 100%);
+    --ok: #15803d;
+    --okbg: #f0fdf4;
+    --bad: #b91c1c;
+    --badbg: #fef2f2;
+    --shadow: 0 2px 12px rgba(26, 115, 232, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0f17;
+      --panel: #131926;
+      --ink: #f1f5f9;
+      --muted: #94a3b8;
+      --line: #1e293b;
+      --soft: #1a2336;
+      --soft-hover: #222e46;
+      --accent: #60a5fa;
+      --accent-2: #818cf8;
+      --accent-ink: #0b0f17;
+      --grad: linear-gradient(135deg, #60a5fa 0%, #818cf8 55%, #38bdf8 100%);
+      --ok: #4ade80;
+      --okbg: #052e16;
+      --bad: #f87171;
+      --badbg: #2a0a0a;
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    display: flex;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; }
+  input, select { font: inherit; color: inherit; }
+
+  /* Barra lateral */
+  .side {
+    width: 276px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    background: var(--panel);
+    border-right: 1px solid var(--line);
+  }
+  .brand {
+    padding: 20px 20px 14px;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .spark {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    background: var(--grad);
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(26, 115, 232, 0.28);
+  }
+  .nuevo {
+    margin: 4px 14px 10px;
+    padding: 10px 14px;
+    border: 1px solid var(--line);
+    background: var(--soft);
+    color: var(--accent);
+    border-radius: 12px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.15s ease;
+  }
+  .nuevo:hover { background: var(--soft-hover); border-color: var(--accent); }
+  .lista { flex: 1; overflow: auto; padding: 0 10px; }
+  .lista h4 {
+    margin: 14px 10px 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    font-size: 13.5px;
+    color: var(--muted);
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .item:hover, .item.act { background: var(--soft); color: var(--ink); font-weight: 500; }
+  .item.act { color: var(--accent); }
+  .item span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .item .x { opacity: 0; font-size: 16px; line-height: 1; color: var(--muted); padding: 2px 4px; border-radius: 4px; }
+  .item:hover .x { opacity: 1; }
+  .item .x:hover { color: var(--bad); background: var(--badbg); }
+  .side-foot {
+    padding: 10px 14px 14px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .borrar { font-size: 12.5px; color: var(--muted); padding: 6px 8px; border-radius: 8px; }
+  .borrar:hover { color: var(--bad); background: var(--badbg); }
+
+  /* Principal */
+  .main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--line);
+  }
+  .menu { display: none; font-size: 20px; padding: 4px 8px; border-radius: 8px; }
+  .menu:hover { background: var(--soft); }
+  .tabs {
+    display: flex;
+    gap: 4px;
+    margin: 0 auto;
+    background: var(--bg);
+    padding: 4px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+  }
+  .tab {
+    padding: 6px 16px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--muted);
+    transition: all 0.15s ease;
+  }
+  .tab:hover { color: var(--ink); }
+  .tab.act {
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(26, 115, 232, 0.25);
+  }
+  .scroll { flex: 1; overflow: auto; }
+  .col { max-width: 760px; margin: 0 auto; padding: 26px 20px; }
+
+  /* Bienvenida estilo Gemini */
+  .hero { padding: 8vh 0 12px; text-align: center; }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--soft);
+    color: var(--accent);
+    font-size: 12.5px;
+    font-weight: 600;
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    background: var(--grad);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero p { margin: 0 auto; max-width: 520px; color: var(--muted); font-size: 15px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 24px; }
+  .chip {
+    padding: 9px 15px;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    border-radius: 999px;
+    font-size: 13.5px;
+    color: var(--ink);
+    box-shadow: var(--shadow);
+    transition: all 0.15s ease;
+  }
+  .chip:hover {
+    border-color: var(--accent);
+    background: var(--soft);
+    color: var(--accent);
+    transform: translateY(-1px);
+  }
+  .msg .chips { justify-content: flex-start; margin-top: 14px; }
+
+  /* Mapa Visual de Ruta de Aprendizaje */
+  .ruta-card {
+    margin: 16px 0 6px;
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+  }
+  .ruta-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .ruta-track {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    scrollbar-width: thin;
+  }
+  .nodo {
+    flex: 0 0 148px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    transition: all 0.15s ease;
+  }
+  .nodo:hover { border-color: var(--accent); background: var(--soft); }
+  .nodo.done { border-color: var(--ok); background: var(--okbg); }
+  .nodo.curr { border-color: var(--accent); background: var(--soft); box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.15); }
+  .nodo-top { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 700; color: var(--muted); }
+  .nodo.done .nodo-top { color: var(--ok); }
+  .nodo.curr .nodo-top { color: var(--accent); }
+  .nodo-tit { font-size: 12.5px; font-weight: 600; line-height: 1.35; color: var(--ink); }
+
+  /* Mensajes */
+  .msg { margin: 0 0 24px; }
+  .msg.user { display: flex; justify-content: flex-end; }
+  .msg.user .txt {
+    background: var(--soft);
+    color: var(--ink);
+    border: 1px solid rgba(26, 115, 232, 0.18);
+    padding: 11px 17px;
+    border-radius: 20px 20px 4px 20px;
+    max-width: 82%;
+    white-space: pre-wrap;
+  }
+  .msg.model {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+  }
+  .msg.model .txt { white-space: pre-wrap; }
+  .acciones { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); display: flex; gap: 14px; }
+  .acc { font-size: 12.5px; color: var(--muted); font-weight: 500; display: inline-flex; align-items: center; gap: 4px; }
+  .acc:hover { color: var(--accent); }
+  .pensando { color: var(--accent); font-size: 14px; font-weight: 500; padding: 8px 4px; }
+  .pensando::after { content: ""; animation: pts 1.2s steps(4) infinite; }
+  @keyframes pts { 0%{content:""} 25%{content:"."} 50%{content:".."} 75%{content:"..."} }
+
+  /* Fuentes desplegables */
+  details.f { margin-top: 12px; font-size: 13px; }
+  details.f > summary {
+    cursor: pointer;
+    color: var(--accent);
+    font-weight: 500;
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: var(--soft);
+  }
+  details.f > summary::-webkit-details-marker { display: none; }
+  details.f > summary::before { content: "▸"; font-size: 11px; }
+  details.f[open] > summary::before { content: "▾"; }
+  details.f .cuerpo {
+    margin: 10px 0 0 6px;
+    padding-left: 12px;
+    border-left: 2px solid var(--accent);
+    color: var(--muted);
+  }
+  details.f details.f { margin-top: 8px; }
+  details.f details.f > summary { background: none; padding: 2px 0; color: var(--ink); }
+  details.f p { margin: 4px 0 0; }
+
+  /* Compositor */
+  .composer { padding: 10px 20px 12px; background: var(--bg); }
+  .caja {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 8px 6px 20px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    box-shadow: var(--shadow);
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .caja:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.14);
+  }
+  .caja input { flex: 1; border: 0; outline: 0; background: none; padding: 9px 0; }
+  .ic {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--muted);
+    font-size: 16px;
+    transition: all 0.15s;
+  }
+  .ic:hover { background: var(--soft); color: var(--accent); }
+  .ic.on { background: var(--bad); color: #fff; animation: pulso 1.2s infinite; }
+  @keyframes pulso { 50% { opacity: 0.6; } }
+  .send { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+  .send:hover { opacity: 0.92; color: var(--accent-ink); background: var(--accent); }
+  .send:disabled { opacity: 0.35; cursor: default; }
+  .aviso { max-width: 760px; margin: 7px auto 0; text-align: center; font-size: 11.5px; color: var(--muted); }
+
+  /* Cuestionarios */
+  .ctrl { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; }
+  select {
+    flex: 1;
+    min-width: 200px;
+    padding: 11px 14px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--panel);
+  }
+  select:focus { outline: none; border-color: var(--accent); }
+  .btn {
+    padding: 11px 20px;
+    border-radius: 12px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-weight: 600;
+    transition: opacity 0.15s;
+  }
+  .btn:hover:not(:disabled) { opacity: 0.92; }
+  .btn:disabled { opacity: 0.4; }
+  .btn.sec { background: var(--panel); color: var(--ink); border: 1px solid var(--line); }
+  .btn.sec:hover { border-color: var(--accent); color: var(--accent); }
+  .muted { color: var(--muted); }
+  .barra { height: 5px; background: var(--line); border-radius: 999px; overflow: hidden; margin-bottom: 16px; }
+  .barra i { display: block; height: 100%; background: var(--grad); transition: width 0.4s; }
+  .q { font-size: 19px; font-weight: 650; letter-spacing: -0.01em; margin: 6px 0 18px; line-height: 1.4; }
+  .op {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--panel);
+    box-shadow: var(--shadow);
+    transition: all 0.15s;
+  }
+  .op:hover:not(:disabled) { border-color: var(--accent); background: var(--soft); }
+  .op.ok { border-color: var(--ok); background: var(--okbg); }
+  .op.bad { border-color: var(--bad); background: var(--badbg); }
+  .fb { margin-top: 16px; padding: 16px 18px; border-radius: 14px; background: var(--soft); border: 1px solid var(--line); font-size: 14px; }
+  .fb b { display: block; margin-bottom: 4px; font-size: 15px; }
+  .nota { font-size: 46px; font-weight: 750; letter-spacing: -0.03em; margin: 0; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .rev { margin: 14px 0; padding: 16px 18px; border: 1px solid var(--line); background: var(--panel); border-radius: 14px; font-size: 14px; }
+  .rev p { margin: 6px 0; }
+
+  /* Progreso */
+  .prog-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+  .prog-head h2 { margin: 0; font-size: 22px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 22px; }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; box-shadow: var(--shadow); }
+  .kpi b { display: block; font-size: 24px; color: var(--accent); letter-spacing: -0.02em; }
+  .kpi span { font-size: 12.5px; color: var(--muted); }
+  .fila { margin: 0 0 16px; background: var(--panel); padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line); }
+  .fila .cab { display: flex; justify-content: space-between; font-size: 14px; font-weight: 500; margin-bottom: 8px; }
+  .pbar { height: 7px; background: var(--line); border-radius: 999px; overflow: hidden; }
+  .pbar i { display: block; height: 100%; background: var(--grad); }
+  .reco { padding: 16px 18px; border-radius: 14px; background: var(--soft); border: 1px solid rgba(26, 115, 232, 0.2); margin-bottom: 22px; font-size: 14px; }
+  .prog-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+
+  @media (max-width: 760px) {
+    .side {
+      position: fixed;
+      inset: 0 auto 0 0;
+      z-index: 20;
+      transform: translateX(-100%);
+      transition: transform 0.2s;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.25);
+    }
+    .side.open { transform: none; }
+    .menu { display: block; }
+    .tabs { margin: 0; overflow: auto; }
+    .tab { padding: 6px 11px; font-size: 13px; }
+    .hero { padding-top: 4vh; }
+    .hero h1 { font-size: 26px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<aside class="side" id="side">
+  <div class="brand"><span class="spark">✦</span>Instructor de Tránsito</div>
+  <button class="nuevo" id="nuevo"><span>+</span> Nueva consulta</button>
+  <div class="lista" id="lista"></div>
+  <div class="side-foot">
+    <button class="borrar" id="borrar">Borrar historial</button>
+  </div>
+</aside>
+
+<div class="main">
+  <div class="top">
+    <button class="menu" id="menu" aria-label="Menú">☰</button>
+    <nav class="tabs">
+      <button class="tab act" data-v="consulta">Consultar</button>
+      <button class="tab" data-v="practica">Practicar</button>
+      <button class="tab" data-v="simulacro">Simulacro</button>
+      <button class="tab" data-v="progreso">Progreso</button>
+    </nav>
+  </div>
+
+  <div class="scroll" id="scroll">
+    <!-- CONSULTA -->
+    <section id="v-consulta" class="col"><div id="mensajes"></div></section>
+
+    <!-- PRÁCTICA / SIMULACRO -->
+    <section id="v-quiz" class="col" hidden>
+      <div class="ctrl">
+        <select id="tema" aria-label="Tema"></select>
+        <button class="btn" id="iniciar"></button>
+      </div>
+      <div id="quiz-area"></div>
+    </section>
+
+    <!-- PROGRESO -->
+    <section id="v-progreso" class="col" hidden></section>
+  </div>
+
+  <div class="composer" id="composer">
+    <form class="caja" id="form" autocomplete="off">
+      <input id="input" maxlength="500" placeholder="Pregunta sobre el reglamento o pide tu ruta de aprendizaje…" />
+      <button type="button" class="ic" id="mic" title="Hablar" aria-label="Dictar pregunta">🎤</button>
+      <button class="ic send" id="enviar" aria-label="Enviar">↑</button>
+    </form>
+    <div class="aviso">Herramienta educativa basada en el Reglamento Nacional de Tránsito del Perú. No reemplaza asesoría legal.</div>
+  </div>
+</div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const el = (tag, cls = "", text = "") => {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text) e.textContent = text;
+  return e;
+};
+const store = {
+  get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+
+let convs = store.get("it_convs", []);
+let stats = store.get("it_stats", {});
+let rutaCompletados = store.get("it_ruta_done", []);
+let current = null;
+let modo = "consulta";
+let temas = [];
+let quiz = null;
+let enviando = false;
+
+const SUGERENCIAS = [
+  "Quiero aprender desde cero",
+  "¿Quién tiene la preferencia en una rotonda?",
+  "¿Cuándo debo usar las luces del vehículo?",
+  "¿Qué dice el reglamento sobre el cinturón de seguridad?",
+  "¿Qué significan las luces del semáforo?",
+];
+
+const RUTA_NODOS = [
+  { icon: "🚦", titulo: "Semáforos y señales" },
+  { icon: "🔄", titulo: "Preferencia de paso y rotondas" },
+  { icon: "⚡", titulo: "Límites de velocidad" },
+  { icon: "🚘", titulo: "Adelantar con seguridad" },
+  { icon: "💡", titulo: "Luces y bocina" },
+  { icon: "🦺", titulo: "Cinturón y reglas del conductor" },
+  { icon: "🅿️", titulo: "Estacionamiento" },
+  { icon: "🚶", titulo: "Peatones" },
+  { icon: "🚫", titulo: "Alcohol y conducción" },
+];
+
+// ---------- Utilidades ----------
+const guardarConvs = () => store.set("it_convs", convs);
+const temaTitulo = (id) => (temas.find((t) => t.id === id) || {}).titulo || (id === "general" || !id ? "General" : id);
+
+function detalleFuente(f, resumen) {
+  const d = el("details", "f");
+  d.appendChild(el("summary", "", resumen || `${f.articulo} · pág. ${f.pagina}`));
+  const c = el("div", "cuerpo");
+  c.appendChild(el("p", "", f.fragmento || "Sin fragmento disponible."));
+  c.appendChild(el("p", "", `${f.fuente} · pág. ${f.pagina}`));
+  d.appendChild(c);
+  return d;
+}
+
+function bloqueFuentes(fuentes) {
+  if (!fuentes || !fuentes.length) return null;
+  const d = el("details", "f");
+  d.appendChild(el("summary", "", `Fuentes (${fuentes.length})`));
+  const c = el("div", "cuerpo");
+  fuentes.forEach((f) => c.appendChild(detalleFuente(f, `${f.articulo} · pág. ${f.pagina}`)));
+  d.appendChild(c);
+  return d;
+}
+
+// ---------- Sugerencias y Mapa Visual del Tutor ----------
+const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+function buscarTema(titulo) {
+  if (!titulo || !temas.length) return null;
+  const palabras = norm(titulo).split(/\W+/).filter((w) => w.length > 4);
+  let mejor = null, puntaje = 0;
+  temas.forEach((t) => {
+    const tt = norm(t.titulo);
+    const p = palabras.filter((w) => tt.includes(w.slice(0, 6))).length;
+    if (p > puntaje) { puntaje = p; mejor = t; }
+  });
+  return mejor;
+}
+
+function marcarProgresoRuta(texto) {
+  const n = norm(texto);
+  RUTA_NODOS.forEach((m) => {
+    if (n.includes(norm(m.titulo)) && !rutaCompletados.includes(m.titulo)) {
+      rutaCompletados.push(m.titulo);
+      store.set("it_ruta_done", rutaCompletados);
+    }
+  });
+}
+
+function bloqueMapaRuta(temaActual = "") {
+  const card = el("div", "ruta-card");
+  const head = el("div", "ruta-head");
+  head.appendChild(el("span", "", "🗺️ Ruta de Aprendizaje del Reglamento"));
+  head.appendChild(el("span", "muted", `${rutaCompletados.length}/${RUTA_NODOS.length} temas revisados`));
+  card.appendChild(head);
+
+  const track = el("div", "ruta-track");
+  RUTA_NODOS.forEach((m, idx) => {
+    const isDone = rutaCompletados.includes(m.titulo);
+    const isCurr = temaActual && norm(temaActual).includes(norm(m.titulo));
+    const nodo = el("button", "nodo" + (isCurr ? " curr" : isDone ? " done" : ""));
+    nodo.type = "button";
+    const top = el("div", "nodo-top");
+    top.appendChild(el("span", "", `${m.icon} Paso ${idx + 1}`));
+    top.appendChild(el("span", "", isCurr ? "Actual" : isDone ? "✓" : "→"));
+    nodo.appendChild(top);
+    nodo.appendChild(el("div", "nodo-tit", m.titulo));
+    nodo.addEventListener("click", () => enviar(`Enséñame: ${m.titulo}`));
+    track.appendChild(nodo);
+  });
+  card.appendChild(track);
+  return card;
+}
+
+function accionChip(s) {
+  if (s.tipo === "practicar") {
+    cambiarVista("practica");
+    const t = buscarTema(s.tema);
+    if (t) $("#tema").value = t.id;
+    $("#iniciar").click();
+  } else {
+    enviar(s.texto);
+  }
+}
+
+function bloqueChips(lista) {
+  const c = el("div", "chips");
+  lista.forEach((s) => {
+    const b = el("button", "chip", s.texto);
+    b.addEventListener("click", () => accionChip(s));
+    c.appendChild(b);
+  });
+  return c;
+}
+
+// ---------- Voz: escuchar respuestas ----------
+const synth = window.speechSynthesis;
+let btnHablando = null;
+
+function detenerVoz() {
+  if (synth) synth.cancel();
+  if (btnHablando) { btnHablando.textContent = "🔊 Escuchar"; btnHablando = null; }
+}
+
+function hablar(texto, btn) {
+  if (!synth) { alert("Tu navegador no admite lectura en voz alta."); return; }
+  if (btnHablando === btn) { detenerVoz(); return; }
+  detenerVoz();
+  const voces = synth.getVoices();
+  const voz = voces.find((v) => /^es[-_](PE|MX|419|US)/i.test(v.lang)) || voces.find((v) => /^es/i.test(v.lang));
+  const partes = texto.split(/(?<=[.!?])\s+/).filter(Boolean);
+  btnHablando = btn;
+  btn.textContent = "⏹ Detener";
+  partes.forEach((p, i) => {
+    const u = new SpeechSynthesisUtterance(p);
+    u.lang = voz ? voz.lang : "es-ES";
+    if (voz) u.voice = voz;
+    u.rate = 1;
+    if (i === partes.length - 1) u.onend = () => { if (btnHablando === btn) detenerVoz(); };
+    u.onerror = () => { if (btnHablando === btn) detenerVoz(); };
+    synth.speak(u);
+  });
+}
+if (synth) synth.onvoiceschanged = () => {};
+
+// ---------- Voz: dictar la pregunta ----------
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let rec = null, escuchando = false;
+
+function alternarMic() {
+  if (escuchando && rec) { rec.stop(); return; }
+  detenerVoz();
+  rec = new SR();
+  rec.lang = "es-PE";
+  rec.interimResults = true;
+  rec.continuous = false;
+  let final = "";
+  rec.onstart = () => { escuchando = true; $("#mic").classList.add("on"); $("#input").placeholder = "Escuchando…"; };
+  rec.onresult = (e) => {
+    let txt = "";
+    for (let i = 0; i < e.results.length; i++) txt += e.results[i][0].transcript;
+    $("#input").value = txt;
+    if (e.results[e.results.length - 1].isFinal) final = txt;
+  };
+  rec.onerror = (e) => {
+    if (e.error === "not-allowed") alert("Permite el acceso al micrófono en el navegador para dictar tu pregunta.");
+  };
+  rec.onend = () => {
+    escuchando = false;
+    $("#mic").classList.remove("on");
+    $("#input").placeholder = "Pregunta sobre el reglamento o pide tu ruta de aprendizaje…";
+    if (final.trim()) enviar(final.trim());
+  };
+  try { rec.start(); } catch {}
+}
+if (!SR) $("#mic").hidden = true;
+$("#mic").addEventListener("click", alternarMic);
+
+// ---------- Navegación ----------
+function cambiarVista(v) {
+  modo = v;
+  document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("act", b.dataset.v === v));
+  $("#v-consulta").hidden = v !== "consulta";
+  $("#v-quiz").hidden = !(v === "practica" || v === "simulacro");
+  $("#v-progreso").hidden = v !== "progreso";
+  $("#composer").hidden = v !== "consulta";
+  $("#side").classList.remove("open");
+  detenerVoz();
+  if (v === "practica" || v === "simulacro") introQuiz();
+  if (v === "progreso") renderProgreso();
+  $("#scroll").scrollTop = 0;
+}
+document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => cambiarVista(b.dataset.v)));
+$("#menu").addEventListener("click", () => $("#side").classList.toggle("open"));
+
+// ---------- Historial ----------
+function renderLista() {
+  const l = $("#lista");
+  l.innerHTML = "";
+  if (!convs.length) {
+    l.appendChild(el("h4", "", "Sin conversaciones"));
+    return;
+  }
+  l.appendChild(el("h4", "", "Recientes"));
+  [...convs].sort((a, b) => b.ts - a.ts).forEach((c) => {
+    const it = el("div", "item" + (current && current.id === c.id ? " act" : ""));
+    it.appendChild(el("span", "", c.titulo));
+    const x = el("button", "x", "×");
+    x.title = "Eliminar";
+    x.addEventListener("click", (e) => {
+      e.stopPropagation();
+      convs = convs.filter((k) => k.id !== c.id);
+      guardarConvs();
+      if (current && current.id === c.id) { current = null; renderChat(); }
+      renderLista();
+    });
+    it.appendChild(x);
+    it.addEventListener("click", () => { current = c; cambiarVista("consulta"); renderChat(); renderLista(); });
+    l.appendChild(it);
+  });
+}
+
+$("#nuevo").addEventListener("click", () => { current = null; cambiarVista("consulta"); renderChat(); renderLista(); $("#input").focus(); });
+$("#borrar").addEventListener("click", () => {
+  if (!convs.length || !confirm("¿Borrar todo el historial de conversaciones?")) return;
+  convs = []; current = null; guardarConvs(); renderChat(); renderLista();
+});
+
+// ---------- Chat ----------
+function esRespuestaDeRuta(m) {
+  if (!m.sugerencias || !m.sugerencias.length) return false;
+  return m.sugerencias.some((s) => s.tipo === "practicar" || (s.texto && s.texto.startsWith("Enséñame:")));
+}
+
+function nodoMensaje(m, conChips = false) {
+  const fila = el("div", "msg " + (m.rol === "user" ? "user" : "model"));
+  const txt = el("div", "txt", m.contenido || "");
+  fila.appendChild(txt);
+  if (m.rol !== "user") {
+    const fu = bloqueFuentes(m.fuentes);
+    if (fu) fila.appendChild(fu);
+    if (m.contenido) agregarAcciones(fila, () => txt.textContent);
+    if (conChips && m.sugerencias && m.sugerencias.length) {
+      if (esRespuestaDeRuta(m)) fila.appendChild(bloqueMapaRuta(m.contenido));
+      fila.appendChild(bloqueChips(m.sugerencias));
+    }
+  }
+  return { fila, txt };
+}
+
+function agregarAcciones(fila, obtenerTexto) {
+  if (fila.querySelector(".acciones")) return;
+  const a = el("div", "acciones");
+  const esc = el("button", "acc", "🔊 Escuchar");
+  esc.addEventListener("click", () => hablar(obtenerTexto(), esc));
+  const cop = el("button", "acc", "📋 Copiar");
+  cop.addEventListener("click", () => {
+    navigator.clipboard?.writeText(obtenerTexto());
+    cop.textContent = "✓ Copiado";
+    setTimeout(() => (cop.textContent = "📋 Copiar"), 1200);
+  });
+  a.append(esc, cop);
+  fila.appendChild(a);
+}
+
+function renderChat() {
+  const box = $("#mensajes");
+  box.innerHTML = "";
+  if (!current || !current.msgs.length) {
+    const h = el("div", "hero");
+    h.appendChild(el("div", "hero-badge", "✦ Asistente IA · Reglamento Nacional de Tránsito"));
+    h.appendChild(el("h1", "", "Hola, ¿qué deseas aprender hoy?"));
+    h.appendChild(el("p", "", "Consulta artículos exactos, inicia tu ruta de aprendizaje guiada o prepárate para tu examen de brevete."));
+    const chips = el("div", "chips");
+    SUGERENCIAS.forEach((s) => {
+      const c = el("button", "chip", s);
+      c.addEventListener("click", () => enviar(s));
+      chips.appendChild(c);
+    });
+    h.appendChild(chips);
+    box.appendChild(h);
+    return;
+  }
+  current.msgs.forEach((m, i) => box.appendChild(nodoMensaje(m, i === current.msgs.length - 1).fila));
+  $("#scroll").scrollTop = $("#scroll").scrollHeight;
+}
+
+const bajar = () => { const s = $("#scroll"); s.scrollTop = s.scrollHeight; };
+
+async function leerError(res) {
+  try { return (await res.json()).detail || "Error inesperado."; } catch { return "Error inesperado."; }
+}
+
+async function enviar(pregunta) {
+  if (enviando || !pregunta) return;
+  enviando = true;
+  detenerVoz();
+  $("#input").value = "";
+  $("#enviar").disabled = true;
+
+  marcarProgresoRuta(pregunta);
+
+  if (!current) {
+    current = { id: Date.now().toString(36), titulo: pregunta.slice(0, 42), ts: Date.now(), msgs: [] };
+    convs.push(current);
+  }
+  const hist = current.msgs.slice(-6).map((m) => ({ rol: m.rol, contenido: m.contenido }));
+  current.msgs.push({ rol: "user", contenido: pregunta });
+  current.ts = Date.now();
+  renderChat();
+  renderLista();
+
+  const espera = el("div", "pensando", "✦ Analizando el reglamento");
+  $("#mensajes").appendChild(espera);
+  bajar();
+
+  const modelo = { rol: "model", contenido: "", fuentes: [] };
+  let nodo = null;
+  const asegurar = () => {
+    if (!nodo) { espera.remove(); nodo = nodoMensaje(modelo); $("#mensajes").appendChild(nodo.fila); }
+  };
+
+  try {
+    const res = await fetch("/api/chat/stream", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ pregunta, historial: hist }),
+    });
+    if (!res.ok) {
+      espera.remove();
+      modelo.contenido = "No se pudo procesar la consulta: " + (await leerError(res));
+      $("#mensajes").appendChild(nodoMensaje(modelo).fila);
+      return;
+    }
+    const reader = res.body.getReader();
+    const dec = new TextDecoder();
+    let buf = "", error = false;
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let i;
+      while ((i = buf.indexOf("\n")) >= 0) {
+        const linea = buf.slice(0, i).trim();
+        buf = buf.slice(i + 1);
+        if (!linea) continue;
+        const ev = JSON.parse(linea);
+        if (ev.t !== undefined) { asegurar(); modelo.contenido += ev.t; nodo.txt.textContent = modelo.contenido; bajar(); }
+        else if (ev.reemplazo !== undefined) { asegurar(); modelo.contenido = ev.reemplazo; nodo.txt.textContent = modelo.contenido; }
+        else if (ev.fuentes !== undefined) {
+          asegurar();
+          modelo.fuentes = ev.fuentes;
+          const fu = bloqueFuentes(ev.fuentes);
+          if (fu) nodo.fila.appendChild(fu);
+          agregarAcciones(nodo.fila, () => nodo.txt.textContent);
+          bajar();
+        } else if (ev.sugerencias !== undefined) {
+          asegurar();
+          modelo.sugerencias = ev.sugerencias;
+          if (ev.sugerencias.length) {
+            if (esRespuestaDeRuta(modelo)) nodo.fila.appendChild(bloqueMapaRuta(pregunta));
+            nodo.fila.appendChild(bloqueChips(ev.sugerencias));
+          }
+          bajar();
+        } else if (ev.error !== undefined) {
+          asegurar(); error = true;
+          modelo.contenido = "No se pudo procesar la consulta: " + ev.error;
+          nodo.txt.textContent = modelo.contenido;
+        }
+      }
+    }
+    if (!nodo) { asegurar(); modelo.contenido = "No recibí respuesta. Intenta de nuevo."; nodo.txt.textContent = modelo.contenido; error = true; }
+    if (!error) { current.msgs.push(modelo); guardarConvs(); }
+    else { current.msgs.pop(); guardarConvs(); }
+  } catch {
+    espera.remove();
+    $("#mensajes").appendChild(nodoMensaje({ rol: "model", contenido: "No se pudo conectar con el servidor. ¿Está corriendo uvicorn?" }).fila);
+    current.msgs.pop(); guardarConvs();
+  } finally {
+    enviando = false;
+    $("#enviar").disabled = false;
+    renderLista();
+    $("#input").focus();
+  }
+}
+
+$("#form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  enviar($("#input").value.trim());
+});
+
+// ---------- Práctica / simulacro ----------
+async function cargarTemas() {
+  try {
+    const r = await fetch("/api/temas");
+    if (r.ok) temas = (await r.json()).temas || [];
+  } catch {}
+}
+
+function poblarTemas() {
+  const s = $("#tema");
+  const previo = s.value;
+  s.innerHTML = "";
+  const todos = el("option", "", "Todos los temas");
+  todos.value = "";
+  s.appendChild(todos);
+  temas.forEach((t) => {
+    const o = el("option", "", `${t.titulo} (${t.total})`);
+    o.value = t.id;
+    s.appendChild(o);
+  });
+  s.value = previo;
+}
+
+function introQuiz() {
+  poblarTemas();
+  $("#iniciar").textContent = modo === "practica" ? "Dame una pregunta" : "Empezar simulacro (10)";
+  const a = $("#quiz-area");
+  a.innerHTML = "";
+  a.appendChild(el("p", "muted", modo === "practica"
+    ? "Una pregunta a la vez, con corrección inmediata y la fuente del reglamento."
+    : "10 preguntas seguidas. Al final ves tu puntaje y repasas los errores con su fuente."));
+}
+
+async function pedirPreguntas(n) {
+  const a = $("#quiz-area");
+  a.innerHTML = "";
+  a.appendChild(el("p", "pensando", "✦ Preparando preguntas"));
+  $("#iniciar").disabled = true;
+  try {
+    const tema = $("#tema").value;
+    const res = await fetch(`/api/quiz?n=${n}` + (tema ? `&tema=${encodeURIComponent(tema)}` : ""));
+    if (!res.ok) { a.innerHTML = ""; a.appendChild(el("p", "muted", await leerError(res))); return null; }
+    return (await res.json()).preguntas;
+  } catch {
+    a.innerHTML = "";
+    a.appendChild(el("p", "muted", "No se pudo conectar con el servidor."));
+    return null;
+  } finally {
+    $("#iniciar").disabled = false;
+  }
+}
+
+$("#iniciar").addEventListener("click", async () => {
+  const preguntas = await pedirPreguntas(modo === "practica" ? 1 : 10);
+  if (!preguntas) return;
+  quiz = { preguntas, i: 0, respuestas: [] };
+  mostrarPregunta();
+});
+
+function mostrarPregunta() {
+  const q = quiz.preguntas[quiz.i];
+  const a = $("#quiz-area");
+  a.innerHTML = "";
+  const total = quiz.preguntas.length;
+
+  const barra = el("div", "barra");
+  const prog = el("i");
+  prog.style.width = `${(quiz.i / total) * 100}%`;
+  barra.appendChild(prog);
+  a.appendChild(barra);
+  a.appendChild(el("div", "muted", `Pregunta ${quiz.i + 1} de ${total}` + (q.tema ? ` · ${temaTitulo(q.tema)}` : "")));
+  a.appendChild(el("div", "q", q.pregunta));
+
+  const botones = q.opciones.map((op, idx) => {
+    const b = el("button", "op", op);
+    b.addEventListener("click", () => responderQuiz(idx, botones, a));
+    a.appendChild(b);
+    return b;
+  });
+}
+
+function registrar(q, acierto) {
+  const t = q.tema || "general";
+  stats[t] = stats[t] || { ok: 0, total: 0 };
+  stats[t].total++;
+  if (acierto) stats[t].ok++;
+  store.set("it_stats", stats);
+}
+
+function responderQuiz(idx, botones, area) {
+  const q = quiz.preguntas[quiz.i];
+  quiz.respuestas.push(idx);
+  registrar(q, idx === q.correcta);
+
+  if (modo === "simulacro") {
+    quiz.i++;
+    quiz.i < quiz.preguntas.length ? mostrarPregunta() : mostrarResultado();
+    return;
+  }
+
+  botones.forEach((b, i) => {
+    b.disabled = true;
+    if (i === q.correcta) b.classList.add("ok");
+    else if (i === idx) b.classList.add("bad");
+  });
+  const fb = el("div", "fb");
+  fb.appendChild(el("b", "", idx === q.correcta ? "✅ Correcto" : "❌ Incorrecto"));
+  fb.appendChild(el("div", "", q.explicacion));
+  fb.appendChild(detalleFuente(q, `Fuente: ${q.articulo} · pág. ${q.pagina}`));
+  area.appendChild(fb);
+  const otra = el("button", "btn", "Otra pregunta");
+  otra.style.marginTop = "16px";
+  otra.addEventListener("click", () => $("#iniciar").click());
+  area.appendChild(otra);
+}
+
+function mostrarResultado() {
+  const a = $("#quiz-area");
+  a.innerHTML = "";
+  const total = quiz.preguntas.length;
+  const aciertos = quiz.preguntas.filter((q, i) => quiz.respuestas[i] === q.correcta).length;
+  const pct = aciertos / total;
+
+  a.appendChild(el("p", "nota", `${aciertos}/${total}`));
+  a.appendChild(el("p", "muted", pct >= 0.8
+    ? "Excelente resultado. Estás bien encaminado para el examen."
+    : pct >= 0.5 ? "Buen avance. Repasa los errores y vuelve a intentarlo."
+    : "Conviene repasar el reglamento por temas antes de volver a intentarlo."));
+
+  const por = {};
+  quiz.preguntas.forEach((q, i) => {
+    const t = q.tema || "general";
+    por[t] = por[t] || { ok: 0, total: 0 };
+    por[t].total++;
+    if (quiz.respuestas[i] === q.correcta) por[t].ok++;
+  });
+  const flojos = Object.entries(por).filter(([, v]) => v.ok / v.total < 0.6).map(([k]) => temaTitulo(k));
+  if (flojos.length) {
+    const r = el("div", "reco", "Para reforzar: " + flojos.join(", ") + ".");
+    r.style.margin = "18px 0";
+    a.appendChild(r);
+  }
+
+  quiz.preguntas.forEach((q, i) => {
+    if (quiz.respuestas[i] === q.correcta) return;
+    const c = el("div", "rev");
+    c.appendChild(el("b", "", q.pregunta));
+    c.appendChild(el("p", "", `Tu respuesta: ${q.opciones[quiz.respuestas[i]]}`));
+    c.appendChild(el("p", "", `Correcta: ${q.opciones[q.correcta]}`));
+    c.appendChild(el("p", "muted", q.explicacion));
+    c.appendChild(detalleFuente(q, `Fuente: ${q.articulo} · pág. ${q.pagina}`));
+    a.appendChild(c);
+  });
+  const otra = el("button", "btn", "Otro simulacro");
+  otra.addEventListener("click", () => $("#iniciar").click());
+  a.appendChild(otra);
+}
+
+// ---------- Progreso ----------
+function descargarResumen(claves, tot, ok) {
+  const pct = Math.round((ok / tot) * 100);
+  const lineas = [
+    "RESUMEN DE PROGRESO - INSTRUCTOR DE TRÁNSITO IA",
+    `Fecha: ${new Date().toLocaleDateString("es-PE")}`,
+    `Preguntas respondidas: ${tot} | Aciertos: ${ok} (${pct}%)`,
+    `Lecciones de ruta revisadas: ${rutaCompletados.length}/${RUTA_NODOS.length}`,
+    "",
+    "DESEMPEÑO POR TEMA:",
+    ...claves.map((k) => {
+      const s = stats[k];
+      return `- ${temaTitulo(k)}: ${Math.round((s.ok / s.total) * 100)}% (${s.ok}/${s.total})`;
+    }),
+  ];
+  const blob = new Blob([lineas.join("\n")], { type: "text/plain;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "resumen-progreso-transito.txt";
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function renderProgreso() {
+  const v = $("#v-progreso");
+  v.innerHTML = "";
+
+  const head = el("div", "prog-head");
+  head.appendChild(el("h2", "", "Tu progreso de aprendizaje"));
+  v.appendChild(head);
+
+  v.appendChild(bloqueMapaRuta());
+
+  const claves = Object.keys(stats).filter((k) => stats[k].total > 0);
+  if (!claves.length) {
+    v.appendChild(el("p", "muted", "Aún no has respondido preguntas de práctica o simulacro. Completa algunas para ver tus métricas por tema."));
+    return;
+  }
+
+  const tot = claves.reduce((s, k) => s + stats[k].total, 0);
+  const ok = claves.reduce((s, k) => s + stats[k].ok, 0);
+  const pct = Math.round((ok / tot) * 100);
+
+  const kpis = el("div", "kpi-grid");
+  const k1 = el("div", "kpi"); k1.append(el("b", "", `${tot}`), el("span", "", "Preguntas respondidas"));
+  const k2 = el("div", "kpi"); k2.append(el("b", "", `${pct}%`), el("span", "", "Precisión global"));
+  const k3 = el("div", "kpi"); k3.append(el("b", "", `${rutaCompletados.length}/${RUTA_NODOS.length}`), el("span", "", "Temas de ruta vistos"));
+  kpis.append(k1, k2, k3);
+  v.appendChild(kpis);
+
+  const flojo = claves
+    .filter((k) => stats[k].total >= 3 && stats[k].ok / stats[k].total < 0.7)
+    .sort((x, y) => stats[x].ok / stats[x].total - stats[y].ok / stats[y].total)[0];
+  if (flojo) {
+    const r = el("div", "reco");
+    r.appendChild(el("div", "", `💡 Recomendación: repasa ${temaTitulo(flojo)} (${Math.round((stats[flojo].ok / stats[flojo].total) * 100)}% de aciertos).`));
+    if (flojo !== "general") {
+      const b = el("button", "btn", "Practicar este tema");
+      b.style.marginTop = "12px";
+      b.addEventListener("click", () => { cambiarVista("practica"); $("#tema").value = flojo; });
+      r.appendChild(b);
+    }
+    v.appendChild(r);
+  }
+
+  claves.sort((x, y) => stats[x].ok / stats[x].total - stats[y].ok / stats[y].total).forEach((k) => {
+    const s = stats[k], p = Math.round((s.ok / s.total) * 100);
+    const f = el("div", "fila");
+    const cab = el("div", "cab");
+    cab.appendChild(el("span", "", temaTitulo(k)));
+    cab.appendChild(el("span", "muted", `${p}% · ${s.ok}/${s.total}`));
+    f.appendChild(cab);
+    const pb = el("div", "pbar");
+    const i = el("i");
+    i.style.width = p + "%";
+    pb.appendChild(i);
+    f.appendChild(pb);
+    v.appendChild(f);
+  });
+
+  const acts = el("div", "prog-actions");
+  const dl = el("button", "btn", "⬇ Descargar resumen");
+  dl.addEventListener("click", () => descargarResumen(claves, tot, ok));
+  const reset = el("button", "btn sec", "Reiniciar progreso");
+  reset.addEventListener("click", () => {
+    if (confirm("¿Reiniciar todo tu progreso y temas de ruta?")) {
+      stats = {};
+      rutaCompletados = [];
+      store.set("it_stats", stats);
+      store.set("it_ruta_done", rutaCompletados);
+      renderProgreso();
+    }
+  });
+  acts.append(dl, reset);
+  v.appendChild(acts);
+}
+
+// ---------- Inicio ----------
+renderLista();
+renderChat();
+cargarTemas();
+</script>
+</body>
+</html>

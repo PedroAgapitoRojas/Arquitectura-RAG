@@ -1,0 +1,1925 @@
+{
+ "temas": {
+  "velocidad": {
+   "titulo": "Velocidad",
+   "palabras": [
+    "velocidad",
+    "limite",
+    "maxima",
+    "minima"
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Cuál debe ser la condición de la velocidad al conducir un vehículo según el Reglamento?",
+     "opciones": [
+      "Debe ser razonable y prudente bajo las condiciones existentes, permitiendo controlar el vehículo para evitar accidentes.",
+      "Debe mantenerse siempre en el límite mínimo establecido.",
+      "Debe ajustarse únicamente a la velocidad de los vehículos circundantes.",
+      "Debe ser la máxima posible para agilizar el tránsito."
+     ],
+     "correcta": 0,
+     "explicacion": "El conductor no debe conducir a una mayor velocidad de la razonable y prudente bajo las condiciones de la vía, considerando riesgos, y debe permitir controlar el vehículo para evitar accidentes.",
+     "articulo": "Artículo 160",
+     "fuente": "reglamento.pdf",
+     "pagina": 49,
+     "fragmento": "Artículo 160.- Prudencia en la velocidad de la conducción. \n \nEl conductor no debe conducir un vehículo a una velocidad mayor de la que sea \nrazonable y prudente, bajo las condiciones de transitabilidad existentes en una vía, \ndebiendo considerar los riesgos y peligros presentes y posibles. \n \nEn todo caso, la velocidad debe ser tal, que le permita controlar el vehículo para \nevitar accidentes."
+    },
+    {
+     "pregunta": "Según las reglas y límites de velocidad mínima, ¿cuál es el límite establecido para caminos?",
+     "opciones": [
+      "20 Km/h, salvo vehículos que deban utilizar permisos.",
+      "La mitad del máximo fijado para cada tipo de vía.",
+      "15 Km/h, salvo vehículos con permisos.",
+      "10 Km/h, salvo vehículos con permisos."
+     ],
+     "correcta": 0,
+     "explicacion": "El artículo 165 establece explícitamente que el límite mínimo de velocidad en caminos es de 20 Km/h, salvo los vehículos que deban utilizar permisos.",
+     "articulo": "Artículo 165",
+     "fuente": "reglamento.pdf",
+     "pagina": 51,
+     "fragmento": "Artículo 165.- Límites mínimos de velocidad. \n \nLas reglas y límites de velocidad mínima son las siguientes: \n \na) En zona urbana y carreteras: la mitad del máximo fijado para cada tipo de vía. \n \nb) En caminos: 20 Km/h, salvo los vehículos que deban utilizar permisos."
+    },
+    {
+     "pregunta": "¿Qué requisito es indispensable para que la autoridad competente establezca otros límites de velocidad excepcionales?",
+     "opciones": [
+      "Contar con la aprobación de los conductores de la zona.",
+      "Contar con un estudio técnico de determinación de velocidad aprobado mediante disposición expresa.",
+      "Realizar una consulta pública previa de treinta días.",
+      "Modificar únicamente la señalización vertical sin requerir estudios previos."
+     ],
+     "correcta": 1,
+     "explicacion": "Para la determinación de los límites de velocidad excepcionales, la autoridad competente debe contar bajo responsabilidad funcional con el estudio técnico de determinación de velocidad aprobado mediante disposición expresa.",
+     "articulo": "Artículo 160",
+     "fuente": "reglamento.pdf",
+     "pagina": 49,
+     "fragmento": "Artículo 160.- Prudencia en la velocidad de la conducción. \n \nEl conductor no debe conducir un vehículo a una velocidad mayor de la que sea \nrazonable y prudente, bajo las condiciones de transitabilidad existentes en una vía, \ndebiendo considerar los riesgos y peligros presentes y posibles. \n \nEn todo caso, la velocidad debe ser tal, que le permita controlar el vehículo para \nevitar accidentes."
+    },
+    {
+     "pregunta": "¿Cómo debe indicarse la disminución de velocidad, salvo en caso de frenado brusco por peligro inminente?",
+     "opciones": [
+      "Encendiendo las luces intermitentes de emergencia únicamente.",
+      "Utilizando la bocina de forma intermitente.",
+      "Sacando ambos brazos para advertir a los vehículos posteriores.",
+      "Utilizando en caso de fuerza mayor la señal con el brazo y mano extendidos fuera del vehículo y hacia abajo."
+     ],
+     "correcta": 3,
+     "explicacion": "Para disminuir la velocidad, salvo frenado brusco por peligro inminente, debe utilizarse en caso de fuerza mayor la señal con el brazo y mano extendidos fuera del vehículo y hacia abajo.",
+     "articulo": "Artículo 168",
+     "fuente": "reglamento.pdf",
+     "pagina": 51,
+     "fragmento": "Artículo 168.- Señales requeridas para disminuir la velocidad. \n \nPara disminuir la velocidad, salvo el caso de frenado brusco por peligro inminente, \ndebe utilizarse en caso de fuerza mayor, la señal con el brazo y mano extendidos fuera \ndel vehículo y hacia abajo. \n \n«Artículo 168-A.- Tolerancia sobre las velocidades máximas permitidas\nA las velocidades máximas permitidas en el presente Reglamento debe aplicarse un \nmargen de tolerancia de 5 Km/h, por lo que el exceso de velocidad es sancionab…"
+    },
+    {
+     "pregunta": "¿Cuál es el margen de tolerancia aplicable a las velocidades máximas permitidas?",
+     "opciones": [
+      "5 Km/h",
+      "15 Km/h",
+      "10 Km/h",
+      "3 Km/h"
+     ],
+     "correcta": 0,
+     "explicacion": "A las velocidades máximas permitidas se debe aplicar un margen de tolerancia de 5 Km/h, siendo el exceso sancionable solo al superar este límite.",
+     "articulo": "Artículo 160",
+     "fuente": "reglamento.pdf",
+     "pagina": 49,
+     "fragmento": "Artículo 160.- Prudencia en la velocidad de la conducción. \n \nEl conductor no debe conducir un vehículo a una velocidad mayor de la que sea \nrazonable y prudente, bajo las condiciones de transitabilidad existentes en una vía, \ndebiendo considerar los riesgos y peligros presentes y posibles. \n \nEn todo caso, la velocidad debe ser tal, que le permita controlar el vehículo para \nevitar accidentes."
+    },
+    {
+     "pregunta": "¿Qué señal debe utilizarse para disminuir la velocidad, salvo en caso de frenado brusco por peligro inminente?",
+     "opciones": [
+      "La señal con el brazo extendido horizontalmente hacia afuera.",
+      "La señal con el brazo y mano extendidos fuera del vehículo y hacia abajo.",
+      "Señales acústicas intermitentes combinadas con luces de freno.",
+      "Encender las luces intermitentes y la bocina."
+     ],
+     "correcta": 1,
+     "explicacion": "El reglamento establece que para disminuir la velocidad, salvo frenado brusco por peligro inminente, debe utilizarse en caso de fuerza mayor la señal con el brazo y mano extendidos fuera del vehículo y hacia abajo.",
+     "articulo": "Artículo 168",
+     "fuente": "reglamento.pdf",
+     "pagina": 51,
+     "fragmento": "Artículo 168.- Señales requeridas para disminuir la velocidad. \n \nPara disminuir la velocidad, salvo el caso de frenado brusco por peligro inminente, \ndebe utilizarse en caso de fuerza mayor, la señal con el brazo y mano extendidos fuera \ndel vehículo y hacia abajo. \n \n«Artículo 168-A.- Tolerancia sobre las velocidades máximas permitidas\nA las velocidades máximas permitidas en el presente Reglamento debe aplicarse un \nmargen de tolerancia de 5 Km/h, por lo que el exceso de velocidad es sancionab…"
+    },
+    {
+     "pregunta": "¿Cuál es el margen de tolerancia aplicable sobre las velocidades máximas permitidas según el reglamento?",
+     "opciones": [
+      "15 Km/h",
+      "5 Km/h",
+      "10 Km/h",
+      "3 Km/h"
+     ],
+     "correcta": 1,
+     "explicacion": "El Artículo 168-A indica que a las velocidades máximas permitidas se debe aplicar un margen de tolerancia de 5 Km/h.",
+     "articulo": "Artículo 168",
+     "fuente": "reglamento.pdf",
+     "pagina": 51,
+     "fragmento": "Artículo 168.- Señales requeridas para disminuir la velocidad. \n \nPara disminuir la velocidad, salvo el caso de frenado brusco por peligro inminente, \ndebe utilizarse en caso de fuerza mayor, la señal con el brazo y mano extendidos fuera \ndel vehículo y hacia abajo. \n \n«Artículo 168-A.- Tolerancia sobre las velocidades máximas permitidas\nA las velocidades máximas permitidas en el presente Reglamento debe aplicarse un \nmargen de tolerancia de 5 Km/h, por lo que el exceso de velocidad es sancionab…"
+    },
+    {
+     "pregunta": "En casos de poca visibilidad, ¿a cuánto deben corresponder las velocidades referidas en los artículos 162, 163 y 164?",
+     "opciones": [
+      "A la tercera parte del máximo fijado para cada tipo de vía.",
+      "A un tercio menos del límite establecido.",
+      "A la mitad del máximo fijado para cada tipo de vía.",
+      "Al valor exacto de la tolerancia permitida."
+     ],
+     "correcta": 2,
+     "explicacion": "El Artículo 166 señala que en casos de poca visibilidad las velocidades referidas corresponderán a la mitad del máximo fijado para cada tipo de vía.",
+     "articulo": "Artículo 166",
+     "fuente": "reglamento.pdf",
+     "pagina": 51,
+     "fragmento": ". \nEn aquellos casos de poca visibilidad las velocidades referidas en los artículos 162, \n163 y 164 del presente reglamento corresponderán a la mitad del máximo fijado para \ncada tipo de vía.\" (*) \n \n(*) Artículo modificado por el Artículo 1 del Decreto Supremo Nº 003-2014-MTC, publicado el 24 abril 2014."
+    },
+    {
+     "pregunta": "Según las normas para que el conductor evalúe la velocidad, ¿qué debe hacer si no tiene el total dominio del vehículo?",
+     "opciones": [
+      "Abandonar la calzada y detener la marcha.",
+      "Acelerar para salir rápidamente de la zona de tráfico denso.",
+      "Encender las luces de emergencia y reducir la velocidad a la mitad.",
+      "Continuar la marcha manteniendo una distancia prudente con otros vehículos."
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 93 establece que si el conductor no tiene el total dominio del vehículo y entorpece la circulación, debe abandonar la calzada y detener la marcha.",
+     "articulo": "Artículo 93",
+     "fuente": "reglamento.pdf",
+     "pagina": 35,
+     "fragmento": "Artículo 93.- Normas para que el conductor evalúe la velocidad a la que debe \ncircular. \n \nEl conductor debe circular siempre a una velocidad permitida tal, que teniendo en \ncuenta su estado físico y mental, el estado del vehículo que conduce, su carga, la \nvisibilidad existente, las condiciones de la vía y el tiempo y la densidad del tránsito, \ntenga siempre el total dominio del vehículo que conduce y no entorpezca la circulación. \nDe no ser así, debe abandonar la calzada y detener la marcha."
+    },
+    {
+     "pregunta": "¿Cuál es el límite máximo de velocidad en zonas comerciales cuando la carretera cruza un centro poblado?",
+     "opciones": [
+      "35 Km/h",
+      "30 Km/h",
+      "55 Km/h",
+      "50 Km/h"
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 163 establece que los límites de velocidad en carreteras que cruzan centros poblados son de 35 Km/h en zonas comerciales.",
+     "articulo": "Artículo 163",
+     "fuente": "reglamento.pdf",
+     "pagina": 50,
+     "fragmento": "Artículo 163.- Límites máximos de velocidad en carreteras que cruzan centros \npoblados. \n \nLos límites de velocidad en Carreteras que cruzan centros poblados, son los \nsiguientes: \n \na) En zonas comerciales: 35 Km/h. \nb) En zonas residenciales: 55 Km/h. \nc) En zonas escolares: 30 Km/h. \n \nLa Autoridad competente, debe señalizar estos cruces."
+    },
+    {
+     "pregunta": "¿Cuál es el límite mínimo de velocidad establecido para caminos?",
+     "opciones": [
+      "20 Km/h",
+      "30 Km/h",
+      "10 Km/h",
+      "La mitad del máximo fijado"
+     ],
+     "correcta": 0,
+     "explicacion": "El artículo establece expresamente que el límite mínimo de velocidad en caminos es de 20 Km/h, salvo los vehículos que deban utilizar permisos.",
+     "articulo": "Artículo 165",
+     "fuente": "reglamento.pdf",
+     "pagina": 51,
+     "fragmento": "Artículo 165.- Límites mínimos de velocidad. \n \nLas reglas y límites de velocidad mínima son las siguientes: \n \na) En zona urbana y carreteras: la mitad del máximo fijado para cada tipo de vía. \n \nb) En caminos: 20 Km/h, salvo los vehículos que deban utilizar permisos."
+    },
+    {
+     "pregunta": "En los cruces de ferrocarril a nivel sin barrera ni semáforos, ¿cuál es la velocidad precautoria máxima permitida?",
+     "opciones": [
+      "30 Km/h",
+      "20 Km/h",
+      "10 Km/h",
+      "40 Km/h"
+     ],
+     "correcta": 1,
+     "explicacion": "El reglamento indica que en cruces de ferrocarril a nivel sin barrera ni semáforos, la velocidad precautoria no debe superar a 20 Km/h.",
+     "articulo": "Artículo 165",
+     "fuente": "reglamento.pdf",
+     "pagina": 51,
+     "fragmento": "Artículo 165.- Límites mínimos de velocidad. \n \nLas reglas y límites de velocidad mínima son las siguientes: \n \na) En zona urbana y carreteras: la mitad del máximo fijado para cada tipo de vía. \n \nb) En caminos: 20 Km/h, salvo los vehículos que deban utilizar permisos."
+    }
+   ]
+  },
+  "preferencia-de-paso": {
+   "titulo": "Preferencia de paso",
+   "palabras": [
+    "preferencia",
+    "rotonda",
+    "interseccion",
+    "ceda",
+    "pare"
+   ],
+   "preguntas": [
+    {
+     "pregunta": "En qué circunstancias los vehículos de emergencia pueden no respetar las normas de circulación, velocidad y estacionamiento?",
+     "opciones": [
+      "Cuando el conductor considere que hay mucho tráfico en la vía.",
+      "Unicamente cuando transporten pacientes graves a un hospital.",
+      "Cuando les fuera absolutamente imprescindible y en cumplimiento estricto de su misión específica.",
+      "Siempre que se encuentren en servicio dentro de la ciudad."
+     ],
+     "correcta": 2,
+     "explicacion": "Los vehículos de emergencia pueden excepcionalmente no respetar dichas normas si les es absolutamente imprescindible y cumplen estrictamente su misión específica.",
+     "articulo": "Artículo 230",
+     "fuente": "reglamento.pdf",
+     "pagina": 63,
+     "fragmento": "Artículo 230.- Excepción a las normas de circulación, velocidad y estacionamiento. \n \nLos vehículos de emergencia pueden excepcionalmente y en cumplimiento estricto \nde su misión específica, no respetar las normas referentes a la circulación, velocidad y \nestacionamiento, si ello les fuera absolutamente imprescindible."
+    },
+    {
+     "pregunta": "Salvo excepciones, por qué lado debe efectuarse el sobrepaso o adelantamiento de un vehículo en movimiento?",
+     "opciones": [
+      "Por la izquierda",
+      "Por el carril central",
+      "Por la derecha",
+      "Por el lado que ofrezca mayor visibilidad"
+     ],
+     "correcta": 0,
+     "explicacion": "El adelantamiento o sobrepaso de un vehículo en movimiento se efectúa, salvo excepciones, por la izquierda.",
+     "articulo": "Artículo 125",
+     "fuente": "reglamento.pdf",
+     "pagina": 43,
+     "fragmento": "Artículo 125.- Reglas generales. \nEl tránsito de vehículos se rige por las siguientes reglas generales: \n \na) El sobrepaso o adelantamiento de un vehículo en movimiento, se efectúa salvo \nexcepciones por la izquierda, retornando el vehículo después de la maniobra a su carril \noriginal. \n \nb) Las vías de doble sentido tienen prioridad de paso en las intersecciones, respecto a \nlas vías de un solo sentido de igual clasificación. \n \nc) Los vehículos oficiales y los vehículos de emergencia como Ambu…"
+    },
+    {
+     "pregunta": "Cómo deben transitar los camiones y los vehículos del servicio público de transporte de pasajeros?",
+     "opciones": [
+      "Por el carril de la izquierda",
+      "Por el carril de la derecha",
+      "Por el carril central de la vía",
+      "Por cualquier carril disponible"
+     ],
+     "correcta": 1,
+     "explicacion": "Los vehículos del servicio público de transporte de pasajeros y los camiones deben transitar por el carril de la derecha.",
+     "articulo": "Artículo 125",
+     "fuente": "reglamento.pdf",
+     "pagina": 43,
+     "fragmento": "Artículo 125.- Reglas generales. \nEl tránsito de vehículos se rige por las siguientes reglas generales: \n \na) El sobrepaso o adelantamiento de un vehículo en movimiento, se efectúa salvo \nexcepciones por la izquierda, retornando el vehículo después de la maniobra a su carril \noriginal. \n \nb) Las vías de doble sentido tienen prioridad de paso en las intersecciones, respecto a \nlas vías de un solo sentido de igual clasificación. \n \nc) Los vehículos oficiales y los vehículos de emergencia como Ambu…"
+    },
+    {
+     "pregunta": "Quién tiene preferencia de paso en una intersección no regulada?",
+     "opciones": [
+      "El vehículo de mayor tamaño",
+      "El vehículo que se aproxime por la derecha",
+      "El vehículo que circule por la vía de mayor velocidad",
+      "El vehículo que hubiere ingresado primero a la intersección"
+     ],
+     "correcta": 3,
+     "explicacion": "En una intersección no regulada, la preferencia de paso corresponde al vehículo que hubiere ingresado primero a la intersección.",
+     "articulo": "Artículo 179",
+     "fuente": "reglamento.pdf",
+     "pagina": 54,
+     "fragmento": "Artículo 179.- Preferencia de paso en intersección no regulada. \n \nEn una intersección no regulada, tiene preferencia de paso el vehículo que hubiere \ningresado primero a la intersección."
+    },
+    {
+     "pregunta": "Qué debe hacer un conductor al percibir las señales audibles y visibles de un vehículo de emergencia?",
+     "opciones": [
+      "Ubicar el vehículo en el carril derecho de ser posible y seguro, disminuir o detener la marcha, y detenerse en las intersecciones",
+      "Cambiar al carril izquierdo y mantener la velocidad",
+      "Acelerar para despejar el camino rápidamente antes de que llegue",
+      "Detenerse inmediatamente en el carril donde se encuentre sin importar la vía"
+     ],
+     "correcta": 0,
+     "explicacion": "El conductor debe ubicar su vehículo en el carril derecho si es posible y seguro, disminuir o detener la marcha, y detenerse en las intersecciones.",
+     "articulo": "Artículo 185",
+     "fuente": "reglamento.pdf",
+     "pagina": 55,
+     "fragmento": "Artículo 185.- Derecho de paso de los vehículos de emergencia y vehículos oficiales. \n \nLos conductores de vehículos deben ceder el paso a los vehículos de emergencia y \nvehículos oficiales, así como a vehículos o convoyes militares o de la policía cuando \nanuncien su presencia por medio de señales audibles y visibles. Al escuchar y ver las \nseñales, el conductor deberá ubicar al vehículo que conduce en el carril derecho de la \nvía de ser posible y seguro y detener o disminuir la marcha y en las…"
+    },
+    {
+     "pregunta": "¿Qué obligación tienen los conductores respecto a los vehículos de emergencia y oficiales?",
+     "opciones": [
+      "Detenerse totalmente únicamente si circulan en sentido contrario.",
+      "Acelerar para evitar obstruir su paso en las intersecciones.",
+      "Darles preferencia de paso solo en vías no reguladas.",
+      "Darles preferencia de paso cuando emitan sus señales audibles y visibles."
+     ],
+     "correcta": 3,
+     "explicacion": "El Artículo 129 establece que los conductores deben dar preferencia de paso a los vehículos de emergencia y oficiales cuando emitan sus señales audibles y visibles correspondientes.",
+     "articulo": "Artículo 129",
+     "fuente": "reglamento.pdf",
+     "pagina": 44,
+     "fragmento": "Artículo 129.- Preferencia de paso. \n \nLos conductores de vehículos deben dar preferencia de paso a los vehículos de \nemergencia y vehículos oficiales cuando éstos emitan sus señales audibles y visibles \ncorrespondientes."
+    },
+    {
+     "pregunta": "¿Cómo debe proceder el conductor de un vehículo que llega a una vía preferencial?",
+     "opciones": [
+      "Ceder el paso a los vehículos que circulen por dicha vía y solo ocuparla cuando esté despejada.",
+      "Detenerse obligatoriamente por un lapso de tres segundos.",
+      "Tocar la bocina antes de ingresar para advertir a los demás conductores.",
+      "Avanzar si el vehículo de la vía preferencial circula a baja velocidad."
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 177 indica que el conductor que llega a una vía preferencial debe ceder el paso a los vehículos que circulan por ella y solo puede ocupar la calzada cuando esté despejada.",
+     "articulo": "Artículo 177",
+     "fuente": "reglamento.pdf",
+     "pagina": 54,
+     "fragmento": "Artículo 177.- Derecho de paso en vía preferencial. \n \nEl conductor de un vehículo que llega una vía preferencial, debe ceder el paso a los \nvehículos que circulen por dicha vía. Sólo puede ocupar la calzada de la vía preferencial \ncuando este despejada y pueda realizar el cruce."
+    },
+    {
+     "pregunta": "¿Quién tiene preferencia de paso cuando dos vehículos se aproximan simultáneamente a una intersección no regulada desde vías diferentes?",
+     "opciones": [
+      "El vehículo que haya ingresado primero a la vía principal.",
+      "El vehículo que tenga mayor tamaño.",
+      "El vehículo que se aproxime por la derecha del otro.",
+      "El vehículo que se aproxime por la izquierda del otro."
+     ],
+     "correcta": 2,
+     "explicacion": "El Artículo 178 establece que en caso de aproximación simultánea a una intersección no regulada desde vías diferentes, tiene preferencia el vehículo que se aproxime por la derecha del otro.",
+     "articulo": "Artículo 178",
+     "fuente": "reglamento.pdf",
+     "pagina": 54,
+     "fragmento": "Artículo 178.- Preferencia de paso en caso de simultaneidad. \n \nCuando dos vehículos se aproximen simultáneamente a una intersección no regulada, \nprocedentes de vías diferentes tiene preferencia de paso el que se aproxime por la \nderecha del otro."
+    },
+    {
+     "pregunta": "¿Qué debe hacer el conductor de un vehículo que realiza un giro a la izquierda, derecha, en U o cambia de carril?",
+     "opciones": [
+      "Mantener la velocidad constante durante toda la maniobra.",
+      "Ceder el derecho de paso a los demás vehículos y a los peatones.",
+      "Utilizar exclusivamente las señales manuales.",
+      "Asegurarse de que no existan vehículos detrás de él antes de girar."
+     ],
+     "correcta": 1,
+     "explicacion": "El Artículo 195 señala que el conductor que gira a la izquierda, derecha, en U o cambia de carril debe ceder el derecho de paso a los demás vehículos y a los peatones.",
+     "articulo": "Artículo 195",
+     "fuente": "reglamento.pdf",
+     "pagina": 56,
+     "fragmento": "Artículo 195.- Regla general. \n \nEl conductor de un vehículo que gira a la izquierda a la derecha, o en “U” o cambia de \ncarril, debe ceder el derecho de paso a los demás vehículos y a los peatones."
+    },
+    {
+     "pregunta": "Según el Artículo 177, ¿en qué condición exacta puede un conductor ocupar la calzada de una vía preferencial al llegar a ella?",
+     "opciones": [
+      "Cuando la vía esté despejada y pueda realizar el cruce.",
+      "Cuando los semáforos se encuentren intermitentes.",
+      "Cuando circule a una velocidad superior a la permitida.",
+      "Cuando los vehículos de la vía principal le concedan el paso mediante señales."
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 177 especifica que solo se puede ocupar la calzada de la vía preferencial cuando esté despejada y se pueda realizar el cruce.",
+     "articulo": "Artículo 177",
+     "fuente": "reglamento.pdf",
+     "pagina": 54,
+     "fragmento": "Artículo 177.- Derecho de paso en vía preferencial. \n \nEl conductor de un vehículo que llega una vía preferencial, debe ceder el paso a los \nvehículos que circulen por dicha vía. Sólo puede ocupar la calzada de la vía preferencial \ncuando este despejada y pueda realizar el cruce."
+    },
+    {
+     "pregunta": "En qué condiciones los vehículos de emergencia pueden no respetar las normas de circulación, velocidad y estacionamiento?",
+     "opciones": [
+      "Siempre que se encuentren en servicio activo dentro de la ciudad.",
+      "En cualquier momento que el conductor lo considere necesario para llegar más rápido.",
+      "Únicamente cuando transporten personal médico de urgencia.",
+      "Cuando sea absolutamente imprescindible y en cumplimiento estricto de su misión específica."
+     ],
+     "correcta": 3,
+     "explicacion": "Los vehículos de emergencia pueden excepcionalmente no respetar dichas normas si les es absolutamente imprescindible y cumplen estrictamente con su misión específica.",
+     "articulo": "Artículo 230",
+     "fuente": "reglamento.pdf",
+     "pagina": 63,
+     "fragmento": "Artículo 230.- Excepción a las normas de circulación, velocidad y estacionamiento. \n \nLos vehículos de emergencia pueden excepcionalmente y en cumplimiento estricto \nde su misión específica, no respetar las normas referentes a la circulación, velocidad y \nestacionamiento, si ello les fuera absolutamente imprescindible."
+    },
+    {
+     "pregunta": "Qué obligación específica tiene el conductor que enfrente una señal de \"PARE\"?",
+     "opciones": [
+      "Detener obligatoriamente el vehículo, permitir el paso a los usuarios de la vía preferencial y luego reanudar la marcha.",
+      "Detenerse únicamente si se aproxima otro vehículo por la derecha.",
+      "Disminuir la velocidad y continuar la marcha sin detenerse por completo.",
+      "Reducir la velocidad y ceder el paso solo si hay peatones."
+     ],
+     "correcta": 0,
+     "explicacion": "El conductor que enfrente una señal de \"PARE\" debe detener obligatoriamente el vehículo, permitir el paso a los usuarios de la vía preferencial y luego reanudar su marcha.",
+     "articulo": "Artículo 44",
+     "fuente": "reglamento.pdf",
+     "pagina": 24,
+     "fragmento": "Artículo 44.- Preferencia de paso. \n \nLa Autoridad competente considerando las características de las vías, puede \nestablecer la preferencia de paso en las intersecciones o cruceros, mediante señales de \n“PARE” o “CEDA EL PASO”. \n \nEl conductor que enfrente una señal de “PARE” debe detener obligatoriamente el \nvehículo que conduce, permitir el paso a los usuarios que circulan por la vía preferencial \ny luego reanudar su marcha. \n \nEl conductor que enfrente una señal de “CEDA EL PASO” debe reduci…"
+    }
+   ]
+  },
+  "senales-y-semaforos": {
+   "titulo": "Señales y semáforos",
+   "palabras": [
+    "senal",
+    "senales",
+    "semaforo",
+    "marcas",
+    "pavimento"
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Cómo se clasifican las marcas en el pavimento teniendo en cuenta su propósito, según las normas de tránsito?",
+     "opciones": [
+      "Marcas en el pavimento y bordes del pavimento, demarcación de objetos, y delineadores reflectivos.",
+      "Señales reglamentarias, preventivas e informativas.",
+      "Líneas continuas, líneas discontinuas y cruces peatonales.",
+      "Demarcaciones horizontales, verticales y luminosas."
+     ],
+     "correcta": 0,
+     "explicacion": "El artículo especifica que las marcas en el pavimento se clasifican en marcas en el pavimento y bordes del pavimento, demarcación de objetos, y delineadores reflectivos.",
+     "articulo": "Artículo 45",
+     "fuente": "reglamento.pdf",
+     "pagina": 24,
+     "fragmento": "Artículo 45.- Marcas en el pavimento. \n \nLas marcas en el pavimento, teniendo en cuenta su propósito se clasifican en: \n \n1) Marcas en el pavimento y bordes del pavimento. \n \n2) Demarcación de objetos. \n \n3) Delineadores reflectivos."
+    },
+    {
+     "pregunta": "¿Qué acción debe tomar la Autoridad competente respecto a los dispositivos no oficiales que alteren la señalización oficial?",
+     "opciones": [
+      "Cubrirlos con pintura reflectiva.",
+      "Evaluar su utilidad antes de removerlos.",
+      "Dejarlos si no interfieren con el tráfico pesado.",
+      "Retirarlos o hacerlos retirar."
+     ],
+     "correcta": 3,
+     "explicacion": "La norma establece que la Autoridad competente retira o hace retirar los dispositivos no oficiales y cualquier otro elemento que altere la señalización oficial.",
+     "articulo": "Artículo 45",
+     "fuente": "reglamento.pdf",
+     "pagina": 24,
+     "fragmento": "Artículo 45.- Marcas en el pavimento. \n \nLas marcas en el pavimento, teniendo en cuenta su propósito se clasifican en: \n \n1) Marcas en el pavimento y bordes del pavimento. \n \n2) Demarcación de objetos. \n \n3) Delineadores reflectivos."
+    },
+    {
+     "pregunta": "¿Qué deben hacer los vehículos automotores y ciclos que enfrenten la señal de luz roja en el semáforo?",
+     "opciones": [
+      "Continuar con precaución si la vía está despejada.",
+      "Acelerar para cruzar antes del cambio de ciclo.",
+      "Tocar el claxon y avanzar lentamente.",
+      "Detenerse antes de la Línea de parada o Línea de parada adelantada y no reiniciar la marcha hasta que encienda la luz verde."
+     ],
+     "correcta": 3,
+     "explicacion": "La luz roja indica detención, obligando a detenerse antes de la línea de parada correspondiente y sin reiniciar la marcha hasta que aparezca la luz verde.",
+     "articulo": "Artículo 45",
+     "fuente": "reglamento.pdf",
+     "pagina": 24,
+     "fragmento": "Artículo 45.- Marcas en el pavimento. \n \nLas marcas en el pavimento, teniendo en cuenta su propósito se clasifican en: \n \n1) Marcas en el pavimento y bordes del pavimento. \n \n2) Demarcación de objetos. \n \n3) Delineadores reflectivos."
+    },
+    {
+     "pregunta": "Según la obligación general, ¿qué deben respetar los usuarios al circular por la vía pública?",
+     "opciones": [
+      "Únicamente las señales pintadas en el pavimento.",
+      "Los mensajes de los dispositivos de control del tránsito, las instrucciones de los Efectivos de la Policía Nacional del Perú y el mandato de las normas legales y reglamentarias.",
+      "Solo los letreros colocados por la municipalidad distrital.",
+      "Las indicaciones de cualquier peatón con experiencia."
+     ],
+     "correcta": 1,
+     "explicacion": "El reglamento establece que los usuarios deben circular respetando los dispositivos de control, las instrucciones policiales y el mandato de las normas legales y reglamentarias.",
+     "articulo": "Artículo 45",
+     "fuente": "reglamento.pdf",
+     "pagina": 24,
+     "fragmento": "Artículo 45.- Marcas en el pavimento. \n \nLas marcas en el pavimento, teniendo en cuenta su propósito se clasifican en: \n \n1) Marcas en el pavimento y bordes del pavimento. \n \n2) Demarcación de objetos. \n \n3) Delineadores reflectivos."
+    },
+    {
+     "pregunta": "¿Cuál es la conducta que deben adoptar los peatones que enfrenten la señal de luz roja en el semáforo vehicular, en la misma dirección de los vehículos?",
+     "opciones": [
+      "No avanzar hasta que aparezca la luz verde.",
+      "Bajar a la calzada únicamente si el semáforo peatonal está apagado.",
+      "Cruzar rápidamente la calzada si no hay vehículos cerca.",
+      "Avanzar con precaución cediendo el paso a los automóviles."
+     ],
+     "correcta": 0,
+     "explicacion": "El texto señala expresamente que los peatones que enfrenten la luz roja en el semáforo vehicular en la misma dirección no deben avanzar hasta que aparezca la luz verde.",
+     "articulo": "Artículo 45",
+     "fuente": "reglamento.pdf",
+     "pagina": 24,
+     "fragmento": "Artículo 45.- Marcas en el pavimento. \n \nLas marcas en el pavimento, teniendo en cuenta su propósito se clasifican en: \n \n1) Marcas en el pavimento y bordes del pavimento. \n \n2) Demarcación de objetos. \n \n3) Delineadores reflectivos."
+    },
+    {
+     "pregunta": "¿Cómo deben actuar los peatones cuando el letrero 'PASE' de un semáforo peatonal se vuelve intermitente?",
+     "opciones": [
+      "Tienen derecho preferente sobre los vehículos detenidos.",
+      "Deben abstenerse de comenzar a cruzar la calzada.",
+      "Deben apresurarse si ya se encuentran a mitad de la calzada.",
+      "Deben cruzar rápidamente antes de que cambie a rojo."
+     ],
+     "correcta": 1,
+     "explicacion": "El fragmento establece que cuando el letrero 'PASE' se vuelve intermitente, tiene el mismo significado que la luz ámbar y los peatones deben abstenerse de comenzar a cruzar la calzada.",
+     "articulo": "Artículo 70",
+     "fuente": "reglamento.pdf",
+     "pagina": 30,
+     "fragmento": "Artículo 70.- Cruce según semáforos. \nEn los lugares donde funcionen semáforos vehiculares los peatones deben cruzar la \ncalzada durante el tiempo que los vehículos permanecen detenidos por la luz roja. \nDonde funcionen semáforos para peatones, éstos deben cruzar la calzada al iluminarse \nel campo verde con el letrero “PASE” y se abstendrán de hacerlo cuando se ilumine el \ncampo rojo con el letrero “ALTO”. \n \nCuando el letrero “PASE”, se vuelva intermitente, tiene el mismo significado que la \nlu…"
+    },
+    {
+     "pregunta": "¿Qué entidad es la encargada de aprobar los proyectos de cruce de vías férreas?",
+     "opciones": [
+      "La Policía Nacional del Perú.",
+      "El Ministerio de Transportes y Comunicaciones.",
+      "La Municipalidad Provincial correspondiente.",
+      "La Organización Ferroviaria."
+     ],
+     "correcta": 1,
+     "explicacion": "El texto indica que el Ministerio de Transportes y Comunicaciones aprueba los proyectos de cruce de vías férreas, previa opinión favorable de la Organización Ferroviaria.",
+     "articulo": "Artículo 70",
+     "fuente": "reglamento.pdf",
+     "pagina": 30,
+     "fragmento": "Artículo 70.- Cruce según semáforos. \nEn los lugares donde funcionen semáforos vehiculares los peatones deben cruzar la \ncalzada durante el tiempo que los vehículos permanecen detenidos por la luz roja. \nDonde funcionen semáforos para peatones, éstos deben cruzar la calzada al iluminarse \nel campo verde con el letrero “PASE” y se abstendrán de hacerlo cuando se ilumine el \ncampo rojo con el letrero “ALTO”. \n \nCuando el letrero “PASE”, se vuelva intermitente, tiene el mismo significado que la \nlu…"
+    },
+    {
+     "pregunta": "En materia de control de tránsito, ¿qué prevalece sobre las señales luminosas o semáforos?",
+     "opciones": [
+      "Las señales verticales preventivas.",
+      "Las indicaciones de los Efectivos de la Policía Nacional del Perú.",
+      "El derecho preferente de paso de los peatones.",
+      "Las marcas en el pavimento."
+     ],
+     "correcta": 1,
+     "explicacion": "El reglamento establece que las indicaciones de los Efectivos de la Policía Nacional del Perú asignados al control del tránsito prevalecen sobre las señales luminosas o semáforos.",
+     "articulo": "Artículo 70",
+     "fuente": "reglamento.pdf",
+     "pagina": 30,
+     "fragmento": "Artículo 70.- Cruce según semáforos. \nEn los lugares donde funcionen semáforos vehiculares los peatones deben cruzar la \ncalzada durante el tiempo que los vehículos permanecen detenidos por la luz roja. \nDonde funcionen semáforos para peatones, éstos deben cruzar la calzada al iluminarse \nel campo verde con el letrero “PASE” y se abstendrán de hacerlo cuando se ilumine el \ncampo rojo con el letrero “ALTO”. \n \nCuando el letrero “PASE”, se vuelva intermitente, tiene el mismo significado que la \nlu…"
+    },
+    {
+     "pregunta": "¿Cómo deben proceder los vehículos que enfrentan una señal de luz roja y flecha verde?",
+     "opciones": [
+      "Deben detenerse obligatoriamente antes de la línea de parada.",
+      "Deben continuar la marcha a velocidad reducida con precaución.",
+      "Deben entrar cuidadosamente al cruce solamente para proseguir en la dirección de la flecha verde, respetando el paso preferente.",
+      "Deben esperar obligatoriamente hasta que aparezca la luz verde completa."
+     ],
+     "correcta": 2,
+     "explicacion": "El artículo indica que los vehículos deben entrar cuidadosamente al cruce, solamente para proseguir en la dirección indicada en la flecha verde, respetando el derecho preferente de paso a los peatones y otros vehículos.",
+     "articulo": "Artículo 70",
+     "fuente": "reglamento.pdf",
+     "pagina": 30,
+     "fragmento": "Artículo 70.- Cruce según semáforos. \nEn los lugares donde funcionen semáforos vehiculares los peatones deben cruzar la \ncalzada durante el tiempo que los vehículos permanecen detenidos por la luz roja. \nDonde funcionen semáforos para peatones, éstos deben cruzar la calzada al iluminarse \nel campo verde con el letrero “PASE” y se abstendrán de hacerlo cuando se ilumine el \ncampo rojo con el letrero “ALTO”. \n \nCuando el letrero “PASE”, se vuelva intermitente, tiene el mismo significado que la \nlu…"
+    },
+    {
+     "pregunta": "¿Cuál es el significado de la señal de Ámbar o Amarillo intermitente para los vehículos?",
+     "opciones": [
+      "Indica que el semáforo está fuera de servicio y rige la norma general.",
+      "Indica prohibición absoluta de avanzar por la intersección.",
+      "Indica pare obligatorio antes de la línea de parada.",
+      "Indica precaución, debiendo llegar a velocidad reducida y continuar con la debida precaución."
+     ],
+     "correcta": 3,
+     "explicacion": "El texto señala textualmente que el Ámbar o Amarillo intermitente indica precaución, y los vehículos deben llegar a velocidad reducida y continuar con la debida precaución.",
+     "articulo": "Artículo 70",
+     "fuente": "reglamento.pdf",
+     "pagina": 30,
+     "fragmento": "Artículo 70.- Cruce según semáforos. \nEn los lugares donde funcionen semáforos vehiculares los peatones deben cruzar la \ncalzada durante el tiempo que los vehículos permanecen detenidos por la luz roja. \nDonde funcionen semáforos para peatones, éstos deben cruzar la calzada al iluminarse \nel campo verde con el letrero “PASE” y se abstendrán de hacerlo cuando se ilumine el \ncampo rojo con el letrero “ALTO”. \n \nCuando el letrero “PASE”, se vuelva intermitente, tiene el mismo significado que la \nlu…"
+    },
+    {
+     "pregunta": "¿Cuál es la acción que debe realizar la autoridad competente respecto a los dispositivos no oficiales?",
+     "opciones": [
+      "Ignorarlos si no afectan la visibilidad",
+      "Legalizarlos mediante un registro especial",
+      "Retirarlos o hacerlos retirar",
+      "Modificarlos para que coincidan con la señalización oficial"
+     ],
+     "correcta": 2,
+     "explicacion": "El texto establece que la Autoridad competente retira o hace retirar los dispositivos no oficiales y cualquier elemento que altere la señalización oficial.",
+     "articulo": "Artículo 34",
+     "fuente": "reglamento.pdf",
+     "pagina": 21,
+     "fragmento": "Artículo 34.- Dispositivos no oficiales. \n \nLa Autoridad competente retira o hace retirar los dispositivos no oficiales y cualquier \notro letrero, signo, demarcación o elemento que altere la señalización oficial o dificulte \nsu percepción."
+    },
+    {
+     "pregunta": "Cuando las luces de un semáforo están dispuestas horizontalmente, ¿cuál es el orden correcto de izquierda a derecha?",
+     "opciones": [
+      "Roja, ámbar o amarilla, verde y flecha verde",
+      "Ámbar o amarilla, roja, verde y flecha verde",
+      "Verde, ámbar o amarilla, roja y flecha verde",
+      "Roja, verde, ámbar o amarilla y flecha verde"
+     ],
+     "correcta": 0,
+     "explicacion": "El reglamento indica que las luces dispuestas horizontalmente deben seguir el orden de roja, ámbar o amarilla, verde y flecha verde, de izquierda a derecha.",
+     "articulo": "Artículo 51",
+     "fuente": "reglamento.pdf",
+     "pagina": 26,
+     "fragmento": "Artículo 51.- Orden de las luces. \n \nLas luces de un semáforo deben estar dispuestas verticalmente en el siguiente orden: \nroja, ámbar o amarilla, verde y flecha verde, de arriba hacia abajo. \n \nExcepcionalmente podrán estar dispuestas horizontalmente en el siguiente orden: \nroja, ámbar o amarilla, verde y flecha verde, de izquierda a derecha. \n \nSECCIÓN IV \n \nCRUCES DE VÍAS FÉRREAS"
+    }
+   ]
+  },
+  "luces-y-visibilidad": {
+   "titulo": "Luces y visibilidad",
+   "palabras": [
+    "luces",
+    "luz",
+    "faros",
+    "visibilidad",
+    "alumbrado"
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Qué debe hacer un conductor en casos de fuerza mayor para girar o cambiar de carril hacia la izquierda?",
+     "opciones": [
+      "Extender el brazo, antebrazo izquierdo y mano horizontalmente fuera del vehículo.",
+      "Extender el antebrazo izquierdo y la mano hacia arriba fuera del vehículo haciendo ángulo recto.",
+      "Extender el brazo derecho horizontalmente fuera del vehículo.",
+      "Mantener encendidas únicamente las luces intermitentes de emergencia."
+     ],
+     "correcta": 0,
+     "explicacion": "Para girar o cambiar de carril hacia la izquierda en casos de fuerza mayor, se debe usar la señal manual con el brazo, antebrazo izquierdo y mano extendidos horizontalmente fuera del vehículo.",
+     "articulo": "Artículo 199",
+     "fuente": "reglamento.pdf",
+     "pagina": 57,
+     "fragmento": "Artículo 199.- Uso de luces en giros o cambios de carril. \n \nPara girar o cambiar de carril el conductor debe utilizar obligatoriamente las luces \ndireccionales que correspondan, del vehículo que conduce, y en casos de fuerza mayor, \ndebe utilizar señales manuales de la siguiente forma: \n \n1) Hacia la izquierda: Brazo y antebrazo izquierdo y mano extendidos \nhorizontalmente fuera del vehículo, y \n \n2) Hacia la derecha: Antebrazo izquierdo y mano extendidos hacia arriba fuera del \nvehículo, hacie…"
+    },
+    {
+     "pregunta": "¿Cuál es la forma correcta de indicar mediante señal manual un giro hacia la derecha en caso de fuerza mayor?",
+     "opciones": [
+      "Mano derecha extendida hacia abajo haciendo ángulo recto.",
+      "Antebrazo derecho extendido horizontalmente hacia el exterior.",
+      "Antebrazo izquierdo y mano extendidos hacia arriba fuera del vehículo, haciendo ángulo recto con el brazo.",
+      "Brazo y antebrazo izquierdo y mano extendidos horizontalmente fuera del vehículo."
+     ],
+     "correcta": 2,
+     "explicacion": "El reglamento establece que para girar a la derecha en caso de fuerza mayor, la señal manual consiste en tener el antebrazo izquierdo y la mano extendidos hacia arriba fuera del vehículo, haciendo ángulo recto con el brazo.",
+     "articulo": "Artículo 199",
+     "fuente": "reglamento.pdf",
+     "pagina": 57,
+     "fragmento": "Artículo 199.- Uso de luces en giros o cambios de carril. \n \nPara girar o cambiar de carril el conductor debe utilizar obligatoriamente las luces \ndireccionales que correspondan, del vehículo que conduce, y en casos de fuerza mayor, \ndebe utilizar señales manuales de la siguiente forma: \n \n1) Hacia la izquierda: Brazo y antebrazo izquierdo y mano extendidos \nhorizontalmente fuera del vehículo, y \n \n2) Hacia la derecha: Antebrazo izquierdo y mano extendidos hacia arriba fuera del \nvehículo, hacie…"
+    },
+    {
+     "pregunta": "¿En qué condiciones está permitido el uso de faros rompe nieblas y busca huellas adicionales?",
+     "opciones": [
+      "En cualquier momento que el conductor lo considere necesario por baja visibilidad.",
+      "Únicamente en vías asfaltadas dentro de la zona urbana con neblina.",
+      "En cualquier vía dentro y fuera del radio urbano durante la noche.",
+      "En zonas de neblina, siempre que estas se encuentren fuera del radio urbano."
+     ],
+     "correcta": 3,
+     "explicacion": "El uso de faros rompe nieblas y busca huellas adicionales está restringido a zonas de neblina y siempre que estas se encuentren fuera del radio urbano, en cualquier tipo de vía permitida.",
+     "articulo": "Artículo 251",
+     "fuente": "reglamento.pdf",
+     "pagina": 67,
+     "fragmento": "Artículo 251.- Uso de faros, luces y dispositivos retrorreflectivos adicionales. \n \nEl uso de faros, luces y dispositivos retrorreflectivos adicionales a los establecidos en \nlos Reglamentos Nacionales de Tránsito y de Vehículos está restringido a la utilización \nde faros rompe nieblas y busca huellas en zonas de neblina y siempre que éstas se \nencuentren fuera del radio urbano, sea en vías asfaltadas, afirmadas, no afirmadas, \ntrochas o similares."
+    },
+    {
+     "pregunta": "¿Qué acción debe realizar obligatoriamente un conductor antes de iniciar la marcha tras detenerse?",
+     "opciones": [
+      "Verificar que puede realizar la maniobra sin riesgo.",
+      "Comprobar el funcionamiento de los faros rompenieblas.",
+      "Encender las luces direccionales hacia la izquierda de forma intermitente.",
+      "Tocar la bocina brevemente para advertir a los peatones."
+     ],
+     "correcta": 0,
+     "explicacion": "Antes de iniciar la marcha, el reglamento exige que el conductor se cerciore de que puede hacerlo sin riesgo.",
+     "articulo": "Artículo 148",
+     "fuente": "reglamento.pdf",
+     "pagina": 46,
+     "fragmento": "Artículo 148.- Precauciones al detener e iniciar la marcha. \n \nPara detener la marcha de un vehículo en caso de emergencia, el conductor hará uso \nde las luces intermitentes y antes de iniciar la maniobra, deberá cerciorarse que puede\nhacerlo sin riesgo."
+    },
+    {
+     "pregunta": "¿Cuándo deben encenderse las luces de freno y retroceso según las disposiciones normativas?",
+     "opciones": [
+      "Solamente durante las horas de la noche o en zonas de neblina.",
+      "A sus fines propios, aun cuando la luz natural sea suficiente.",
+      "Únicamente cuando se transite fuera del radio urbano.",
+      "Solo cuando la luz natural sea insuficiente para la visibilidad."
+     ],
+     "correcta": 1,
+     "explicacion": "Las luces de freno y retroceso deben encenderse a sus fines propios, incluso si la luz natural es suficiente.",
+     "articulo": "Artículo 153",
+     "fuente": "reglamento.pdf",
+     "pagina": 47,
+     "fragmento": "zonas de neblina debidamente señalizadas. (*) \n \n(*) Literal modificado por la Primera Disposición Complementaria Modificatoria del Decreto Supremo Nº 011-2018- \nMTC, publicado el 12 julio 2018. \n \nf) Luces rompenieblas: deben usarse sólo para sus fines propios. \n \ng) Las luces de freno y retroceso se encienden a sus fines propios, aunque la luz \nnatural sea suficiente."
+    },
+    {
+     "pregunta": "¿Qué medida se debe tomar respecto a la circulación de un vehículo automotor si la revisión técnica comprueba deficiencias que constituyen un peligro para los ocupantes y demás usuarios?",
+     "opciones": [
+      "Se permite circular únicamente durante el día.",
+      "Se debe circular reduciendo la velocidad a la mitad.",
+      "Se permite circular con luz baja permanente.",
+      "Se prohíbe su circulación."
+     ],
+     "correcta": 3,
+     "explicacion": "El Artículo 242 prohíbe la circulación de vehículos si la revisión técnica detecta deficiencias que representan un peligro en el tránsito.",
+     "articulo": "Artículo 242",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 242.- Deficiencias detectadas. \n \nEstá prohibida la circulación de vehículos automotores y vehículos combinados, si \ncomo resultado de la revisión técnica del vehículo, se comprueba que acusan \ndeficiencias de tal naturaleza que su utilización en el tránsito constituye un peligro, \ntanto para sus ocupantes como para los demás usuarios de la vía pública. \n \n“Artículo 243.- Sistemas y elementos de iluminación. \n \nPara poder transitar por las vías públicas terrestres, los vehículos deben t…"
+    },
+    {
+     "pregunta": "¿En qué condición deben mantenerse los dispositivos de alumbrado y señalización óptica para que un vehículo pueda transitar por las vías públicas terrestres?",
+     "opciones": [
+      "Funcionando exclusivamente durante la noche.",
+      "En buenas condiciones de uso y funcionamiento.",
+      "En proceso de actualización anual.",
+      "Únicamente con las láminas retroreflectivas limpias."
+     ],
+     "correcta": 1,
+     "explicacion": "El Artículo 243 establece que los vehículos deben tener los dispositivos de alumbrado y señalización óptica en buenas condiciones de uso y funcionamiento.",
+     "articulo": "Artículo 242",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 242.- Deficiencias detectadas. \n \nEstá prohibida la circulación de vehículos automotores y vehículos combinados, si \ncomo resultado de la revisión técnica del vehículo, se comprueba que acusan \ndeficiencias de tal naturaleza que su utilización en el tránsito constituye un peligro, \ntanto para sus ocupantes como para los demás usuarios de la vía pública. \n \n“Artículo 243.- Sistemas y elementos de iluminación. \n \nPara poder transitar por las vías públicas terrestres, los vehículos deben t…"
+    },
+    {
+     "pregunta": "¿Cómo deben circular los vehículos motorizados en las carreteras de la red vial nacional durante las veinticuatro horas, salvo excepciones?",
+     "opciones": [
+      "Con luz baja de manera permanente.",
+      "Con luz alta permanente.",
+      "Utilizando únicamente las luces intermitentes.",
+      "Sin ninguna luz encendida."
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 244 indica que en las carreteras de la red vial nacional los vehículos deben circular con luz baja de manera permanente durante las veinticuatro horas, excepto en eventos que requieran luz alta.",
+     "articulo": "Artículo 242",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 242.- Deficiencias detectadas. \n \nEstá prohibida la circulación de vehículos automotores y vehículos combinados, si \ncomo resultado de la revisión técnica del vehículo, se comprueba que acusan \ndeficiencias de tal naturaleza que su utilización en el tránsito constituye un peligro, \ntanto para sus ocupantes como para los demás usuarios de la vía pública. \n \n“Artículo 243.- Sistemas y elementos de iluminación. \n \nPara poder transitar por las vías públicas terrestres, los vehículos deben t…"
+    },
+    {
+     "pregunta": "¿Cuál debe ser el límite de velocidad en casos de poca visibilidad en relación con los artículos 162, 163 y 164?",
+     "opciones": [
+      "La mitad del máximo fijado para cada tipo de vía.",
+      "El doble del máximo fijado.",
+      "Un cuarto del máximo fijado para cada vía.",
+      "La misma velocidad establecida para cada tipo de vía."
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 166 señala que en casos de poca visibilidad las velocidades referidas corresponderán a la mitad del máximo fijado para cada tipo de vía.",
+     "articulo": "Artículo 242",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 242.- Deficiencias detectadas. \n \nEstá prohibida la circulación de vehículos automotores y vehículos combinados, si \ncomo resultado de la revisión técnica del vehículo, se comprueba que acusan \ndeficiencias de tal naturaleza que su utilización en el tránsito constituye un peligro, \ntanto para sus ocupantes como para los demás usuarios de la vía pública. \n \n“Artículo 243.- Sistemas y elementos de iluminación. \n \nPara poder transitar por las vías públicas terrestres, los vehículos deben t…"
+    },
+    {
+     "pregunta": "Según las normas de tránsito, ¿qué debe hacer un conductor antes de iniciar la marcha tras detenerse en una situación de emergencia?",
+     "opciones": [
+      "Cerciorarse de que puede hacerlo sin riesgo.",
+      "Tocar la bocina de forma intermitente.",
+      "Esperar la autorización de un vehículo oficial.",
+      "Encender los faros delanteros con luz alta."
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 148 establece que antes de iniciar la maniobra, el conductor deberá cerciorarse de que puede hacerlo sin riesgo.",
+     "articulo": "Artículo 242",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 242.- Deficiencias detectadas. \n \nEstá prohibida la circulación de vehículos automotores y vehículos combinados, si \ncomo resultado de la revisión técnica del vehículo, se comprueba que acusan \ndeficiencias de tal naturaleza que su utilización en el tránsito constituye un peligro, \ntanto para sus ocupantes como para los demás usuarios de la vía pública. \n \n“Artículo 243.- Sistemas y elementos de iluminación. \n \nPara poder transitar por las vías públicas terrestres, los vehículos deben t…"
+    },
+    {
+     "pregunta": "¿Cuál es la restricción para el uso de faros rompe nieblas y busca huellas según el reglamento?",
+     "opciones": [
+      "Deben usarse exclusivamente dentro del radio urbano.",
+      "Está prohibido su uso en vías afirmadas bajo cualquier circunstancia.",
+      "Se permite su uso en zonas de neblina siempre que estén fuera del radio urbano.",
+      "Se pueden utilizar en cualquier zona siempre que haya luz natural suficiente."
+     ],
+     "correcta": 2,
+     "explicacion": "El uso de faros rompe nieblas y busca huellas está restringido a zonas de neblina siempre que se encuentren fuera del radio urbano.",
+     "articulo": "Artículo 251",
+     "fuente": "reglamento.pdf",
+     "pagina": 67,
+     "fragmento": "Artículo 251.- Uso de faros, luces y dispositivos retrorreflectivos adicionales. \n \nEl uso de faros, luces y dispositivos retrorreflectivos adicionales a los establecidos en \nlos Reglamentos Nacionales de Tránsito y de Vehículos está restringido a la utilización \nde faros rompe nieblas y busca huellas en zonas de neblina y siempre que éstas se \nencuentren fuera del radio urbano, sea en vías asfaltadas, afirmadas, no afirmadas, \ntrochas o similares."
+    },
+    {
+     "pregunta": "En carreteras y caminos, al aproximarse dos vehículos en sentido contrario, ¿a qué distancia prudente mínima deben bajar las luces delanteras?",
+     "opciones": [
+      "A una distancia no menor de doscientos metros.",
+      "A una distancia no menor de cien metros.",
+      "A una distancia no menor de quinientos metros.",
+      "A una distancia no menor de ciento cincuenta metros."
+     ],
+     "correcta": 0,
+     "explicacion": "Los conductores deben bajar las luces delanteras a una distancia prudente no menor de doscientos metros cuando se aproximen vehículos en sentido contrario.",
+     "articulo": "Artículo 245",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 245.- Medidas para evitar encandilamiento o deslumbramiento. \n \nEn las carreteras y caminos, cuando se aproximen dos vehículos en sentido contrario, \nambos conductores deben bajar las luces delanteras, a una distancia prudente no menor \nde doscientos (200) metros y apagar cualquier otra luz que pueda causar \nencandilamiento o deslumbramiento. También debe bajar sus luces el vehículo que se \naproxime a otro. En ningún caso deben usarse luces de estacionamiento cuando el \nvehículo esté en…"
+    }
+   ]
+  },
+  "licencias-y-documentos": {
+   "titulo": "Licencias y documentos",
+   "palabras": [
+    "licencia",
+    "brevete",
+    "documento",
+    "soat",
+    "tarjeta",
+    "revision"
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Qué aspecto comprende, entre otros, la revisión técnica periódica de los vehículos automotores y combinados destinados a circular por la vía pública?",
+     "opciones": [
+      "La verificación exclusiva del sistema de frenos y dirección.",
+      "La verificación de las condiciones mecánicas, control de emisiones de gases tóxicos y emisión de ruidos.",
+      "La comprobación de la póliza de seguros y el pago de impuestos vehiculares.",
+      "La inspección de la pintura y los accesorios decorativos del vehículo."
+     ],
+     "correcta": 1,
+     "explicacion": "El fragmento establece que la revisión técnica periódica comprende la verificación de condiciones mecánicas, el control de emisiones de gases tóxicos o nocivos y la emisión de ruidos.",
+     "articulo": "Artículo 241",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 241.- Inspección técnica periódica. \n \nLos vehículos automotores y los vehículos combinados destinados a circular por la \nvía pública, deben ser sometidos a una revisión técnica periódica que comprenda entre \notros aspectos la verificación de las condiciones mecánicas, el control de emisiones de \ngases y productos de la combustión en el motor considerados tóxicos o nocivos para la \nsalud y la emisión de ruidos."
+    },
+    {
+     "pregunta": "Según la normativa sobre licencias de conducir, ¿cómo se califica la inobservancia de la prohibición de tramitar un duplicado, recategorización, revalidación, canje o nueva licencia cuando esta se encuentra retenida, suspendida o cancelada?",
+     "opciones": [
+      "Infracción leve",
+      "Infracción grave",
+      "Infracción muy grave",
+      "Infracción atenuada"
+     ],
+     "correcta": 2,
+     "explicacion": "El texto especifica que la inobservancia de esta disposición constituye una infracción muy grave.",
+     "articulo": "Artículo 241",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 241.- Inspección técnica periódica. \n \nLos vehículos automotores y los vehículos combinados destinados a circular por la \nvía pública, deben ser sometidos a una revisión técnica periódica que comprenda entre \notros aspectos la verificación de las condiciones mecánicas, el control de emisiones de \ngases y productos de la combustión en el motor considerados tóxicos o nocivos para la \nsalud y la emisión de ruidos."
+    },
+    {
+     "pregunta": "¿A quién debe mostrar el conductor la Tarjeta de Identificación Vehicular cuando este se lo solicite?",
+     "opciones": [
+      "A un Efectivo de la Policía Nacional del Perú asignado al control del tránsito",
+      "A cualquier peatón en la vía pública",
+      "Únicamente al propietario del vehículo",
+      "A los inspectores municipales de comercio"
+     ],
+     "correcta": 0,
+     "explicacion": "El conductor tiene la obligación de mostrar la Tarjeta de Identificación Vehicular cuando un Efectivo de la Policía Nacional del Perú asignado al control del tránsito se lo solicite.",
+     "articulo": "Artículo 241",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 241.- Inspección técnica periódica. \n \nLos vehículos automotores y los vehículos combinados destinados a circular por la \nvía pública, deben ser sometidos a una revisión técnica periódica que comprenda entre \notros aspectos la verificación de las condiciones mecánicas, el control de emisiones de \ngases y productos de la combustión en el motor considerados tóxicos o nocivos para la \nsalud y la emisión de ruidos."
+    },
+    {
+     "pregunta": "De acuerdo con el artículo 262, ¿cómo debe portar y exhibir un vehículo motorizado la Placa Única Nacional de Rodaje para circular en una vía pública?",
+     "opciones": [
+      "De manera legible y de acuerdo a las normas legales vigentes y de la autoridad competente",
+      "De manera oculta y protegida contra el lodo",
+      "Solamente en la parte posterior y pintada a mano",
+      "Colocada en el parabrisas interior de forma provisional"
+     ],
+     "correcta": 0,
+     "explicacion": "El artículo señala que todo vehículo motorizado debe portar y exhibir de manera legible la Placa Única Nacional de Rodaje de acuerdo con las normas legales vigentes y las establecidas por la autoridad competente.",
+     "articulo": "Artículo 241",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 241.- Inspección técnica periódica. \n \nLos vehículos automotores y los vehículos combinados destinados a circular por la \nvía pública, deben ser sometidos a una revisión técnica periódica que comprenda entre \notros aspectos la verificación de las condiciones mecánicas, el control de emisiones de \ngases y productos de la combustión en el motor considerados tóxicos o nocivos para la \nsalud y la emisión de ruidos."
+    },
+    {
+     "pregunta": "¿Cuál es la calificación de la infracción por conducir un vehículo con el motor en punto neutro o apagado?",
+     "opciones": [
+      "Leve",
+      "Grave",
+      "Muy grave",
+      "No constituye infracción"
+     ],
+     "correcta": 1,
+     "explicacion": "La tabla de infracciones clasifica como 'Grave' la conducta de conducir un vehículo con el motor en punto neutro o apagado (código G. 24).",
+     "articulo": "Artículo 241",
+     "fuente": "reglamento.pdf",
+     "pagina": 65,
+     "fragmento": "Artículo 241.- Inspección técnica periódica. \n \nLos vehículos automotores y los vehículos combinados destinados a circular por la \nvía pública, deben ser sometidos a una revisión técnica periódica que comprenda entre \notros aspectos la verificación de las condiciones mecánicas, el control de emisiones de \ngases y productos de la combustión en el motor considerados tóxicos o nocivos para la \nsalud y la emisión de ruidos."
+    },
+    {
+     "pregunta": "¿Cuál es la entidad encargada de determinar el programa y contenido del Taller Cambiemos de Actitud?",
+     "opciones": [
+      "Los Centros de Evaluación",
+      "El Ministerio de Transportes y Comunicaciones mediante Decreto Supremo",
+      "Las Escuelas de Conductores",
+      "La DGTT mediante Resolución Directoral"
+     ],
+     "correcta": 3,
+     "explicacion": "El fragmento establece que el programa y contenido del Taller Cambiemos de Actitud será determinado por la DGTT mediante Resolución Directoral.",
+     "articulo": "Artículo 314",
+     "fuente": "reglamento.pdf",
+     "pagina": 84,
+     "fragmento": "Artículo 314.- (Derogado) \n \n“Artículo 315.- Taller Cambiemos de Actitud \n \nDurante o después del período de suspensión de la Licencia de Conducir, la \nhabilitación del conductor estará condicionada a su participación en el Taller \nCambiemos de actitud. La acreditación de la participación en el taller se realizará \nmediante constancia de finalización expedida por las Escuelas de Conductores, la cual \ndeberá ser registrada en el Sistema Nacional de Conductores y tendrá una vigencia de \nseis (06) …"
+    },
+    {
+     "pregunta": "¿Qué vigencia tiene la constancia de finalización del Taller Cambiemos de Actitud registrada en el Sistema Nacional de Conductores?",
+     "opciones": [
+      "Tres (03) meses",
+      "Un (01) año",
+      "Indefinida",
+      "Seis (06) meses"
+     ],
+     "correcta": 3,
+     "explicacion": "El fragmento indica textualmente que la constancia de finalización tendrá una vigencia de seis (06) meses.",
+     "articulo": "Artículo 314",
+     "fuente": "reglamento.pdf",
+     "pagina": 84,
+     "fragmento": "Artículo 314.- (Derogado) \n \n“Artículo 315.- Taller Cambiemos de Actitud \n \nDurante o después del período de suspensión de la Licencia de Conducir, la \nhabilitación del conductor estará condicionada a su participación en el Taller \nCambiemos de actitud. La acreditación de la participación en el taller se realizará \nmediante constancia de finalización expedida por las Escuelas de Conductores, la cual \ndeberá ser registrada en el Sistema Nacional de Conductores y tendrá una vigencia de \nseis (06) …"
+    },
+    {
+     "pregunta": "Según el Reglamento Nacional de Licencias de Conducir, ¿dónde se establecen los procedimientos, requisitos y condiciones de los centros de instrucción?",
+     "opciones": [
+      "En la Directiva Nº 004-2007- MTC/15",
+      "En el Decreto Supremo Nº 026-2016-MTC",
+      "En la Ley General de Transporte",
+      "En el Reglamento Nacional de Tránsito"
+     ],
+     "correcta": 0,
+     "explicacion": "El fragmento señala que los procedimientos, requisitos y condiciones son establecidos en la Directiva Nº 004-2007- MTC/15.",
+     "articulo": "Artículo 314",
+     "fuente": "reglamento.pdf",
+     "pagina": 84,
+     "fragmento": "Artículo 314.- (Derogado) \n \n“Artículo 315.- Taller Cambiemos de Actitud \n \nDurante o después del período de suspensión de la Licencia de Conducir, la \nhabilitación del conductor estará condicionada a su participación en el Taller \nCambiemos de actitud. La acreditación de la participación en el taller se realizará \nmediante constancia de finalización expedida por las Escuelas de Conductores, la cual \ndeberá ser registrada en el Sistema Nacional de Conductores y tendrá una vigencia de \nseis (06) …"
+    },
+    {
+     "pregunta": "Para que un vehículo automotor o combinado circule por una vía, ¿qué documento debe portar obligatoriamente el conductor respecto al seguro?",
+     "opciones": [
+      "Un recibo de pago de la compañía aseguradora",
+      "Una constancia notarial de cobertura",
+      "El Certificado SOAT físico vigente correspondiente",
+      "Una póliza impresa general de accidentes"
+     ],
+     "correcta": 2,
+     "explicacion": "El artículo especifica que el conductor debe portar el Certificado SOAT físico vigente correspondiente cuando no se trate de la modalidad electrónica.",
+     "articulo": "Artículo 314",
+     "fuente": "reglamento.pdf",
+     "pagina": 84,
+     "fragmento": "Artículo 314.- (Derogado) \n \n“Artículo 315.- Taller Cambiemos de Actitud \n \nDurante o después del período de suspensión de la Licencia de Conducir, la \nhabilitación del conductor estará condicionada a su participación en el Taller \nCambiemos de actitud. La acreditación de la participación en el taller se realizará \nmediante constancia de finalización expedida por las Escuelas de Conductores, la cual \ndeberá ser registrada en el Sistema Nacional de Conductores y tendrá una vigencia de \nseis (06) …"
+    },
+    {
+     "pregunta": "En caso de contarse con un Certificado SOAT electrónico, ¿cómo debe ser verificada su contratación y vigencia por la autoridad competente?",
+     "opciones": [
+      "En la base de datos del Ministerio de Transportes y Comunicaciones",
+      "Mediante la presentación del recibo bancario",
+      "Exigiendo obligatoriamente el documento impreso",
+      "Mediante llamada telefónica a la aseguradora"
+     ],
+     "correcta": 0,
+     "explicacion": "El texto indica que la contratación y vigencia del seguro electrónico será verificada por la autoridad competente en la base de datos del Ministerio de Transportes y Comunicaciones.",
+     "articulo": "Artículo 314",
+     "fuente": "reglamento.pdf",
+     "pagina": 84,
+     "fragmento": "Artículo 314.- (Derogado) \n \n“Artículo 315.- Taller Cambiemos de Actitud \n \nDurante o después del período de suspensión de la Licencia de Conducir, la \nhabilitación del conductor estará condicionada a su participación en el Taller \nCambiemos de actitud. La acreditación de la participación en el taller se realizará \nmediante constancia de finalización expedida por las Escuelas de Conductores, la cual \ndeberá ser registrada en el Sistema Nacional de Conductores y tendrá una vigencia de \nseis (06) …"
+    },
+    {
+     "pregunta": "¿Qué debe verificar un conductor antes de ingresar a la vía pública, según las reglas generales?",
+     "opciones": [
+      "Que la licencia de conducir corresponda a la clase y categoría del vehículo.",
+      "Que el vehículo se encuentre en adecuadas condiciones de seguridad, operativo y cuente con un dispositivo de advertencia para casos de emergencia.",
+      "Que el certificado SOAT electrónico esté impreso en el vehículo.",
+      "Que el vehículo cuente con combustible suficiente únicamente."
+     ],
+     "correcta": 1,
+     "explicacion": "El Artículo 90 establece que antes de ingresar a la vía pública, el conductor debe verificar que el vehículo esté en adecuadas condiciones de seguridad y operativo, y que cuente con un dispositivo de advertencia para casos de emergencia.",
+     "articulo": "Artículo 90",
+     "fuente": "reglamento.pdf",
+     "pagina": 33,
+     "fragmento": "Artículo 90.- Reglas generales para el conductor. \n \nLos conductores deben:\na) Antes de ingresar a la vía pública: \nVerificar que el vehículo que conduce se encuentra en adecuadas condiciones de \nseguridad y operativo para circular. \n \nVerificar que el vehículo que conduce cuenta con un dispositivo de advertencia para \ncasos de emergencia. \n \nb) En la vía pública: \n \nCircular con cuidado y prevención. \n \n\"Artículo 91.- Documentación requerida \n \nEl conductor durante la conducción del vehículo de…"
+    },
+    {
+     "pregunta": "De acuerdo con el Artículo 91, ¿cuál de los siguientes documentos debe portar y exhibir el conductor cuando el Efectivo de la Policía Nacional del Perú lo solicite?",
+     "opciones": [
+      "Pasaporte vigente.",
+      "Recibo de pago de impuestos vehiculares.",
+      "Tarjeta de Identificación Vehicular correspondiente al vehículo que conduce.",
+      "Póliza de seguro internacional."
+     ],
+     "correcta": 2,
+     "explicacion": "El Artículo 91 indica que el conductor debe portar y exhibir, entre otros documentos, la Tarjeta de Identificación Vehicular correspondiente al vehículo que conduce.",
+     "articulo": "Artículo 90",
+     "fuente": "reglamento.pdf",
+     "pagina": 33,
+     "fragmento": "Artículo 90.- Reglas generales para el conductor. \n \nLos conductores deben:\na) Antes de ingresar a la vía pública: \nVerificar que el vehículo que conduce se encuentra en adecuadas condiciones de \nseguridad y operativo para circular. \n \nVerificar que el vehículo que conduce cuenta con un dispositivo de advertencia para \ncasos de emergencia. \n \nb) En la vía pública: \n \nCircular con cuidado y prevención. \n \n\"Artículo 91.- Documentación requerida \n \nEl conductor durante la conducción del vehículo de…"
+    }
+   ]
+  },
+  "alcohol-y-sustancias": {
+   "titulo": "Alcohol y sustancias",
+   "palabras": [
+    "alcohol",
+    "ebriedad",
+    "drogas",
+    "sustancias",
+    "dosaje"
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Cuál es la consecuencia legal si un conductor se niega a someterse a las pruebas de intoxicación solicitadas por el efectivo de la Policía Nacional?",
+     "opciones": [
+      "Se establece la presunción legal en su contra.",
+      "Su vehículo será retenido de forma indefinida en la comisaría.",
+      "Se le aplicará una multa automática sin derecho a apelación.",
+      "Se le suspenderá la licencia de conducir por un plazo de un año."
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 94 establece explícitamente que la negativa del conductor a someterse a las pruebas de intoxicación establece la presunción legal en su contra.",
+     "articulo": "Artículo 94",
+     "fuente": "reglamento.pdf",
+     "pagina": 35,
+     "fragmento": "Artículo 94.- Pruebas de intoxicación. \n \nEl conductor está obligado a someterse a las pruebas que le solicite el Efectivo de la \nPolicía Nacional del Perú, asignado al control del tránsito, para determinar su estado de \nintoxicación por alcohol, drogas, estupefacientes u otros tóxicos, o su idoneidad, en ese \nmomento, para conducir. Su negativa establece la presunción legal en su contra."
+    },
+    {
+     "pregunta": "Según el Artículo 307, ¿cómo se determina el grado alcohólico máximo permitido a los conductores y peatones intervenidos?",
+     "opciones": [
+      "De acuerdo con lo previsto en el Código Penal.",
+      "Segúnel criterio del efectivo policial al momento de la intervención.",
+      "Mediante una tabla establecida exclusivamente por el Ministerio de Transportes y Comunicaciones.",
+      "Mediante un porcentaje fijo del cero por ciento en todos los casos."
+     ],
+     "correcta": 0,
+     "explicacion": "El numeral 1 del Artículo 307 indica que el grado alcohólico máximo permitido a los conductores y peatones intervenidos será el previsto en el Código Penal.",
+     "articulo": "Artículo 307",
+     "fuente": "reglamento.pdf",
+     "pagina": 79,
+     "fragmento": "Artículo 307.- Grado alcohólico sancionable en los conductores y peatones. \n \n\"1. El grado alcohólico máximo permitido a los conductores y peatones que sean \nintervenidos por la autoridad, será el previsto en el Código Penal.\"(*) \n \n(*) Numeral modificado por el Artículo 1 del Decreto Supremo Nº 003-2014-MTC, publicado el 24 abril 2014. \n \n2. El efectivo policial podrá exigir al intervenido que se someta a una serie de \npruebas, como el test “HOGAN” y/o pruebas de coordinación y/o equilibrio, el…"
+    },
+    {
+     "pregunta": "De acuerdo con el Artículo 307, ¿qué valor probatorio tienen los resultados de las pruebas realizadas mediante equipos certificados por la autoridad nacional competente?",
+     "opciones": [
+      "Requieren la validación obligatoria de un juez de tránsito.",
+      "Constituyen un medio probatorio suficiente.",
+      "Tienen validez solo si el conductor firma un acta de conformidad.",
+      "Sirven únicamente como referencia para un examen médico posterior."
+     ],
+     "correcta": 1,
+     "explicacion": "El numeral 3 del Artículo 307 señala que el resultado de las pruebas realizadas mediante equipos certificados por la autoridad nacional competente constituye medio probatorio suficiente.",
+     "articulo": "Artículo 307",
+     "fuente": "reglamento.pdf",
+     "pagina": 79,
+     "fragmento": "Artículo 307.- Grado alcohólico sancionable en los conductores y peatones. \n \n\"1. El grado alcohólico máximo permitido a los conductores y peatones que sean \nintervenidos por la autoridad, será el previsto en el Código Penal.\"(*) \n \n(*) Numeral modificado por el Artículo 1 del Decreto Supremo Nº 003-2014-MTC, publicado el 24 abril 2014. \n \n2. El efectivo policial podrá exigir al intervenido que se someta a una serie de \npruebas, como el test “HOGAN” y/o pruebas de coordinación y/o equilibrio, el…"
+    },
+    {
+     "pregunta": "¿Qué medida se debe adoptar si un peatón presuntamente bajo los efectos del alcohol es detectado cometiendo una supuesta infracción de tránsito?",
+     "opciones": [
+      "Será detenido en una celda policial hasta que recupere la sobriedad.",
+      "Se le prohibirá transitar por la vía pública durante veinticuatro horas.",
+      "Será conducido por el efectivo policial para el examen etílico o toxicológico correspondiente.",
+      "Será multado en el lugar de los hechos de manera inmediata."
+     ],
+     "correcta": 2,
+     "explicacion": "El Artículo 334 dispone que el peatón en presunto estado de intoxicación que cometa una infracción será conducido por el efectivo policial interviniente para el examen etílico o toxicológico correspondiente.",
+     "articulo": "Artículo 334",
+     "fuente": "reglamento.pdf",
+     "pagina": 96,
+     "fragmento": "Artículo 334.- Procedimiento ante la presunción de intoxicación del peatón. \nEl peatón que presuntamente se encuentre bajo los efectos del alcohol o de \nsustancias estupefacientes y haya sido detectado cometiendo una supuesta infracción \nde tránsito, será conducido por el Efectivo de la Policía Nacional interviniente, para el \nexamen etílico o toxicológico correspondiente. \n \nEn caso de resultar positivo el examen etílico o toxicológico, se debe proceder de \nacuerdo a lo señalado en el presente …"
+    },
+    {
+     "pregunta": "Según la Tabla de Infracciones y Sanciones, ¿cuál es la calificación y sanción para quien conduce con presencia de alcohol en la sangre (en proporción mayor a lo previsto en el Código Penal) o bajo efectos de estupefacientes y participa en un accidente de tránsito?",
+     "opciones": [
+      "Leve con amonestación escrita y retención del vehículo.",
+      "Grave con multa de 0.5 UIT y suspensión de licencia por tres años.",
+      "Muy Grave con Multa de 1 UIT, cancelación de la licencia de conducir e inhabilitación definitiva.",
+      "Leve con multa monetaria menor y sin afectar la licencia de conducir."
+     ],
+     "correcta": 2,
+     "explicacion": "La infracción código M. 01 establece que conducir bajo dichos efectos y participar en un accidente se califica como Muy Grave, sancionado con Multa de 1 UIT, cancelación de la licencia e inhabilitación definitiva.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "a por el Artículo 2 del Decreto Supremo Nº 029 2009-MTC, publicado el 20 julio 2009. \n(2) De conformidad con el Artículo 1 del Decreto Supremo Nº 037-2010-MTC, publicado el 28 julio 2010, se dispone \nhasta el 31 de diciembre de 2011, la aplicación de las medidas dispuestas en la presente Disposición Complementaria y \nTransitorias.\nTABLA DE INFRACCIONES Y SANCIONES \nCÓDIGO INFRACCIÓN CALIFICACIÓN SANCIÓN MEDIDA \nPREVENTIVA \nResponsable \nSolidario \nM. 01 Conducir con presencia de alcohol en la san…"
+    },
+    {
+     "pregunta": "¿Qué sanción corresponde a la infracción código M.01 cuando se conduce con presencia de alcohol o drogas y se participa en un accidente de tránsito?",
+     "opciones": [
+      "Amonestación escrita y retención del vehículo",
+      "Multa de 1 UIT y cancelación de la licencia de conducir e inhabilitación definitiva para obtener licencia",
+      "Multa de 0.5 UIT y suspensión de licencia por tres años",
+      "Multa de 1 UIT y suspensión temporal de la licencia por un año"
+     ],
+     "correcta": 1,
+     "explicacion": "El código M.01 establece multa de 1 UIT, cancelación de la licencia e inhabilitación definitiva cuando se conduce bajo los efectos de alcohol o drogas y se participa en un accidente.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "a por el Artículo 2 del Decreto Supremo Nº 029 2009-MTC, publicado el 20 julio 2009. \n(2) De conformidad con el Artículo 1 del Decreto Supremo Nº 037-2010-MTC, publicado el 28 julio 2010, se dispone \nhasta el 31 de diciembre de 2011, la aplicación de las medidas dispuestas en la presente Disposición Complementaria y \nTransitorias.\nTABLA DE INFRACCIONES Y SANCIONES \nCÓDIGO INFRACCIÓN CALIFICACIÓN SANCIÓN MEDIDA \nPREVENTIVA \nResponsable \nSolidario \nM. 01 Conducir con presencia de alcohol en la san…"
+    },
+    {
+     "pregunta": "Según el Artículo 334, ¿qué debe hacer el Efectivo de la Policía Nacional con un peatón detectado cometiendo una supuesta infracción y presuntamente bajo los efectos del alcohol?",
+     "opciones": [
+      "Retener su documento de identidad y aplicarle una multa inmediata",
+      "Conducirlo directamente a la comisaría para su detención preventiva",
+      "Llamar a un familiar para que lo retire de la vía pública",
+      "Conducirlo para el examen etílico o toxicológico correspondiente"
+     ],
+     "correcta": 3,
+     "explicacion": "El procedimiento indica que el peatón bajo presunta intoxicación será conducido por el policía para el examen etílico o toxicológico correspondiente.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "a por el Artículo 2 del Decreto Supremo Nº 029 2009-MTC, publicado el 20 julio 2009. \n(2) De conformidad con el Artículo 1 del Decreto Supremo Nº 037-2010-MTC, publicado el 28 julio 2010, se dispone \nhasta el 31 de diciembre de 2011, la aplicación de las medidas dispuestas en la presente Disposición Complementaria y \nTransitorias.\nTABLA DE INFRACCIONES Y SANCIONES \nCÓDIGO INFRACCIÓN CALIFICACIÓN SANCIÓN MEDIDA \nPREVENTIVA \nResponsable \nSolidario \nM. 01 Conducir con presencia de alcohol en la san…"
+    },
+    {
+     "pregunta": "De acuerdo con el Artículo 328, ¿cuál es el procedimiento ante la presunción de intoxicación de un conductor?",
+     "opciones": [
+      "Se le aplica la sanción directamente sin necesidad de pruebas médicas previas",
+      "El conductor debe acudir por sus propios medios a un centro médico en un plazo de 24 horas",
+      "El efectivo policial interviniente conducirá a la persona para el examen etílico o toxicológico correspondiente",
+      "Se inmoviliza el vehículo únicamente si el conductor se niega a firmar la papeleta"
+     ],
+     "correcta": 2,
+     "explicacion": "La norma establece que la persona presuntamente bajo efectos del alcohol o sustancias estupefacientes será conducida por el Efectivo de la Policía Nacional para el examen etílico o toxicológico.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "a por el Artículo 2 del Decreto Supremo Nº 029 2009-MTC, publicado el 20 julio 2009. \n(2) De conformidad con el Artículo 1 del Decreto Supremo Nº 037-2010-MTC, publicado el 28 julio 2010, se dispone \nhasta el 31 de diciembre de 2011, la aplicación de las medidas dispuestas en la presente Disposición Complementaria y \nTransitorias.\nTABLA DE INFRACCIONES Y SANCIONES \nCÓDIGO INFRACCIÓN CALIFICACIÓN SANCIÓN MEDIDA \nPREVENTIVA \nResponsable \nSolidario \nM. 01 Conducir con presencia de alcohol en la san…"
+    },
+    {
+     "pregunta": "¿Qué establece el Artículo 88 respecto a los conductores?",
+     "opciones": [
+      "Está prohibido conducir bajo la influencia de bebidas alcohólicas, drogas, estimulantes, disolventes y elementos que reduzcan la capacidad de reacción y buen manejo",
+      "Se permite el consumo de bebidas alcohólicas siempre que no superen los límites legales",
+      "Se prohíbe únicamente el uso de dispositivos móviles mientras se conduce",
+      "Los conductores de vehículos menores están exentos de la prohibición de consumir estimulantes"
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 88 prohíbe expresamente conducir bajo la influencia de alcohol, drogas, estimulantes, disolventes y cualquier otro elemento que reduzca la capacidad de reacción y buen manejo.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "a por el Artículo 2 del Decreto Supremo Nº 029 2009-MTC, publicado el 20 julio 2009. \n(2) De conformidad con el Artículo 1 del Decreto Supremo Nº 037-2010-MTC, publicado el 28 julio 2010, se dispone \nhasta el 31 de diciembre de 2011, la aplicación de las medidas dispuestas en la presente Disposición Complementaria y \nTransitorias.\nTABLA DE INFRACCIONES Y SANCIONES \nCÓDIGO INFRACCIÓN CALIFICACIÓN SANCIÓN MEDIDA \nPREVENTIVA \nResponsable \nSolidario \nM. 01 Conducir con presencia de alcohol en la san…"
+    },
+    {
+     "pregunta": "Bajo la infracción con código M.03, ¿cuál es la sanción por conducir un vehículo automotor sin tener licencia de conducir o permiso provisional?",
+     "opciones": [
+      "Multa de 0.5 UIT y suspensión de la licencia de conducir por tres años",
+      "Multa de 0.25 UIT y amonestación",
+      "Multa de 1 UIT y cancelación definitiva de la licencia",
+      "Únicamente el internamiento del vehículo sin multa pecuniaria"
+     ],
+     "correcta": 0,
+     "explicacion": "El código M.03 tipifica como infracción muy grave conducir sin licencia o permiso provisional, sancionándolo con multa de 0.5 UIT y suspensión de la licencia de conducir por tres años.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "a por el Artículo 2 del Decreto Supremo Nº 029 2009-MTC, publicado el 20 julio 2009. \n(2) De conformidad con el Artículo 1 del Decreto Supremo Nº 037-2010-MTC, publicado el 28 julio 2010, se dispone \nhasta el 31 de diciembre de 2011, la aplicación de las medidas dispuestas en la presente Disposición Complementaria y \nTransitorias.\nTABLA DE INFRACCIONES Y SANCIONES \nCÓDIGO INFRACCIÓN CALIFICACIÓN SANCIÓN MEDIDA \nPREVENTIVA \nResponsable \nSolidario \nM. 01 Conducir con presencia de alcohol en la san…"
+    },
+    {
+     "pregunta": "¿Qué elementos están prohibidos al conducir según el reglamento, además del alcohol?",
+     "opciones": [
+      "Drogas, estimulantes, disolventes y cualquier elemento que reduzca la capacidad de reacción y buen manejo",
+      "Cualquier tipo de alimento sólido consumido al volante",
+      "Únicamente medicamentos recetados por un médico",
+      "Bebidas energizantes de venta libre"
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 88 prohíbe conducir bajo la influencia de bebidas alcohólicas, drogas, estimulantes, disolventes y cualquier otro elemento que reduzca la capacidad de reacción y buen manejo.",
+     "articulo": "Artículo 88",
+     "fuente": "reglamento.pdf",
+     "pagina": 33,
+     "fragmento": "Artículo 88.- Prohibición del consumo de bebidas alcohólicas y otros. \n \nEstá prohibido conducir bajo la influencia de bebidas alcohólicas, drogas, \nestimulantes o disolventes y de cualquier otro elemento que reduzca la capacidad de \nreacción y buen manejo del conductor."
+    },
+    {
+     "pregunta": "¿Cuáles son las sanciones administrativas aplicables a los conductores por infracciones previstas en el Reglamento?",
+     "opciones": [
+      "Multa, suspensión de la licencia de conducir, y cancelación definitiva de la licencia con inhabilitación del conductor",
+      "Retención del vehículo, arresto temporal y multa",
+      "Suspensión temporal del vehículo, multa y cursos obligatorios de reeducación vial",
+      "Multa, amonestación escrita y trabajo comunitario"
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 309 establece textualmente que las sanciones administrativas aplicables son: multa, suspensión de la licencia de conducir, y cancelación definitiva de la licencia de conducir e inhabilitación del conductor.",
+     "articulo": "Artículo 309",
+     "fuente": "reglamento.pdf",
+     "pagina": 80,
+     "fragmento": "Artículo 309.- Sanciones aplicables. \n \nLas sanciones administrativas aplicables a los conductores por las infracciones \nprevistas en el presente Reglamento son: \n \n1) Multa. \n \n2) Suspensión de la licencia de conducir. \n \n3) Cancelación definitiva de la licencia de conducir e inhabilitación del conductor."
+    }
+   ]
+  },
+  "seguridad-y-pasajeros": {
+   "titulo": "Seguridad y pasajeros",
+   "palabras": [
+    "cinturon",
+    "casco",
+    "pasajeros",
+    "ninos",
+    "seguridad"
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿A quién pertenece con carácter de uso exclusivo el color del chaleco de los efectivos de la Policía Nacional del Perú en motocicletas?",
+     "opciones": [
+      "A cualquier institución pública autorizada",
+      "A los acompañantes con autorización especial",
+      "A los conductores de motocicletas de colección",
+      "A los efectivos de la Policía Nacional del Perú"
+     ],
+     "correcta": 3,
+     "explicacion": "El color del chaleco de los efectivos de la Policía Nacional del Perú es de uso exclusivo de sus efectivos, estando prohibida su utilización por cualquier otra persona o institución.",
+     "articulo": "Artículo 104",
+     "fuente": "reglamento.pdf",
+     "pagina": 36,
+     "fragmento": "otocicleta. El color \ndel chaleco de los efectivos de la Policía Nacional del Perú será de uso exclusivo de sus \nefectivos, estando prohibida su utilización por cualquier otra persona o institución. \nAsimismo, queda prohibido llevar algún objeto por encima o detrás del chaleco o \nchaqueta que restrinja o impida la visibilidad del número de matrícula. \n \n105.4 Independientemente de la obligación de portar y exhibir la Placa Única \nNacional de Rodaje, se exceptúa de lo dispuesto en el numeral 105.…"
+    },
+    {
+     "pregunta": "¿Qué motocicletas se encuentran exceptuadas de cumplir con los numerales 105.2 y 105.3 sobre cascos y chalecos con número de matrícula?",
+     "opciones": [
+      "Todas las motocicletas que transporten carga autorizada",
+      "Las motocicletas con motor de cilindrada menor a 50 cc",
+      "Las motocicletas de colección, con placa de exhibición y las de motor con cilindrada mayor a 500 cc",
+      "Las motocicletas conducidas únicamente por personal de seguridad privada"
+     ],
+     "correcta": 2,
+     "explicacion": "Se exceptúa de lo dispuesto en los numerales 105.2 y 105.3 a los conductores y acompañantes de motocicletas de colección, de las que cuenten con placa de exhibición y de aquéllas que cuenten con un motor con cilindrada mayor a 500 cc.",
+     "articulo": "Artículo 104",
+     "fuente": "reglamento.pdf",
+     "pagina": 36,
+     "fragmento": "otocicleta. El color \ndel chaleco de los efectivos de la Policía Nacional del Perú será de uso exclusivo de sus \nefectivos, estando prohibida su utilización por cualquier otra persona o institución. \nAsimismo, queda prohibido llevar algún objeto por encima o detrás del chaleco o \nchaqueta que restrinja o impida la visibilidad del número de matrícula. \n \n105.4 Independientemente de la obligación de portar y exhibir la Placa Única \nNacional de Rodaje, se exceptúa de lo dispuesto en el numeral 105.…"
+    },
+    {
+     "pregunta": "Bajo qué supuesto está permitido utilizar un dispositivo electrónico que reproduzca imágenes o videos con fines de entretenimiento visual en un vehículo:",
+     "opciones": [
+      "Cuando el conductor mantenga una sola mano sobre el volante",
+      "Cuando los dispositivos estén instalados de manera que solo los ocupantes de los asientos posteriores puedan ver la imagen o video",
+      "Cuando el conductor lo utilice exclusivamente en vías urbanas",
+      "Cuando el vehículo cuente con sistemas de posicionamiento global GPS activos"
+     ],
+     "correcta": 1,
+     "explicacion": "Está permitido si los dispositivos se encuentran instalados de manera tal que solo los ocupantes de los asientos posteriores puedan ver la imagen o el video que se reproduzca.",
+     "articulo": "Artículo 104",
+     "fuente": "reglamento.pdf",
+     "pagina": 36,
+     "fragmento": "otocicleta. El color \ndel chaleco de los efectivos de la Policía Nacional del Perú será de uso exclusivo de sus \nefectivos, estando prohibida su utilización por cualquier otra persona o institución. \nAsimismo, queda prohibido llevar algún objeto por encima o detrás del chaleco o \nchaqueta que restrinja o impida la visibilidad del número de matrícula. \n \n105.4 Independientemente de la obligación de portar y exhibir la Placa Única \nNacional de Rodaje, se exceptúa de lo dispuesto en el numeral 105.…"
+    },
+    {
+     "pregunta": "¿Cuál es la medida preventiva aplicable a la infracción G. 17 por conducir vehículos con lunas o vidrios polarizados sin la autorización correspondiente?",
+     "opciones": [
+      "Internamiento temporal del conductor",
+      "Retención de la licencia de conducir",
+      "Retención del vehículo",
+      "Cancelación de la licencia de conducir"
+     ],
+     "correcta": 2,
+     "explicacion": "Para la infracción G.17, la medida preventiva establecida es la retención del vehículo.",
+     "articulo": "Artículo 104",
+     "fuente": "reglamento.pdf",
+     "pagina": 36,
+     "fragmento": "otocicleta. El color \ndel chaleco de los efectivos de la Policía Nacional del Perú será de uso exclusivo de sus \nefectivos, estando prohibida su utilización por cualquier otra persona o institución. \nAsimismo, queda prohibido llevar algún objeto por encima o detrás del chaleco o \nchaqueta que restrinja o impida la visibilidad del número de matrícula. \n \n105.4 Independientemente de la obligación de portar y exhibir la Placa Única \nNacional de Rodaje, se exceptúa de lo dispuesto en el numeral 105.…"
+    },
+    {
+     "pregunta": "De acuerdo con las obligaciones del conductor y acompañante de motocicletas o bicicletas, ¿qué elemento adicional debe usar el conductor si su casco no tiene protector cortaviento ni el vehículo carece de parabrisas?",
+     "opciones": [
+      "Un dispositivo GPS integrado",
+      "Guantes de cuero reglamentarios",
+      "Anteojos protectores",
+      "Un chaleco con material retrorreflectivo"
+     ],
+     "correcta": 2,
+     "explicacion": "El conductor además debe usar anteojos protectores cuando el casco no tenga protector cortaviento o el vehículo carezca de parabrisas.",
+     "articulo": "Artículo 104",
+     "fuente": "reglamento.pdf",
+     "pagina": 36,
+     "fragmento": "otocicleta. El color \ndel chaleco de los efectivos de la Policía Nacional del Perú será de uso exclusivo de sus \nefectivos, estando prohibida su utilización por cualquier otra persona o institución. \nAsimismo, queda prohibido llevar algún objeto por encima o detrás del chaleco o \nchaqueta que restrinja o impida la visibilidad del número de matrícula. \n \n105.4 Independientemente de la obligación de portar y exhibir la Placa Única \nNacional de Rodaje, se exceptúa de lo dispuesto en el numeral 105.…"
+    },
+    {
+     "pregunta": "¿Cuál de las siguientes opciones describe correctamente lo permitido respecto a los dispositivos electrónicos de entretenimiento visual mientras se conduce un vehículo?",
+     "opciones": [
+      "Está permitido usarlos si el conductor mantiene una mano en el volante.",
+      "Está permitida su utilización provisional si el vehículo está en marcha.",
+      "Está prohibida la utilización de cualquier dispositivo que reproduzca imágenes o videos con fines de entretenimiento visual mientras se conduce.",
+      "Está permitido usarlos si la pantalla es pequeña."
+     ],
+     "correcta": 2,
+     "explicacion": "El reglamento establece que está prohibida la utilización, mientras se conduce un vehículo, de cualquier dispositivo electrónico que reproduzca imágenes o videos con fines de entretenimiento visual.",
+     "articulo": "Artículo 85",
+     "fuente": "reglamento.pdf",
+     "pagina": 32,
+     "fragmento": "o provisional dentro del vehículo de \ncualquier dispositivo electrónico que reproduzca imágenes o videos con fines de \nentretenimiento visual; salvo que ocurra alguno de los siguientes supuestos: \n \n1) Que los dispositivos se encuentren instalados, de manera tal, que solo los \nocupantes de los asientos posteriores puedan ver la imagen o el video que se \nreproduzca. \n \n2) Que los dispositivos sean instalados de manera provisional, mientras el vehículo se \nencuentre estacionado y con el motor apag…"
+    },
+    {
+     "pregunta": "Según las definiciones del reglamento, ¿cómo se define un \"Ciclo\"?",
+     "opciones": [
+      "Un vehículo automotor de dos ruedas propulsado exclusivamente por un motor eléctrico.",
+      "Cualquier medio de transporte utilizado exclusivamente en ciclovías.",
+      "Un vehículo destinado exclusivamente al transporte de carga pesada sin pedales.",
+      "Un vehículo de una o más ruedas, accionado por el esfuerzo muscular de las personas que lo ocupan, principalmente a través de pedales o manivelas."
+     ],
+     "correcta": 3,
+     "explicacion": "El texto define al ciclo como un vehículo de una o más ruedas, accionado por el esfuerzo muscular de las personas que lo ocupan, principalmente a través de la transmisión de movimiento a la rueda trasera mediante pedales o manivelas.",
+     "articulo": "Artículo 85",
+     "fuente": "reglamento.pdf",
+     "pagina": 32,
+     "fragmento": "o provisional dentro del vehículo de \ncualquier dispositivo electrónico que reproduzca imágenes o videos con fines de \nentretenimiento visual; salvo que ocurra alguno de los siguientes supuestos: \n \n1) Que los dispositivos se encuentren instalados, de manera tal, que solo los \nocupantes de los asientos posteriores puedan ver la imagen o el video que se \nreproduzca. \n \n2) Que los dispositivos sean instalados de manera provisional, mientras el vehículo se \nencuentre estacionado y con el motor apag…"
+    },
+    {
+     "pregunta": "De acuerdo con el reglamento sobre cinturones de seguridad y cabezales, ¿qué alternativa tienen los vehículos automotores de la categoría L5 (vehículos menores de tres ruedas) en los asientos de los pasajeros?",
+     "opciones": [
+      "Alternativamente a los cinturones de seguridad, pueden tener uno o más soportes fijados a su estructura para que los pasajeros se asir.",
+      "Pueden carecer por completo de cualquier sistema de sujeción.",
+      "Deben contar obligatoriamente con cinturones de seguridad de tres puntos.",
+      "Deben utilizar arneses de cuerpo completo."
+     ],
+     "correcta": 0,
+     "explicacion": "El artículo indica que los vehículos de la categoría L5 pueden tener, alternativamente a los cinturones de seguridad para los asientos de pasajeros, uno o más soportes fijados a su estructura para asirse.",
+     "articulo": "Artículo 85",
+     "fuente": "reglamento.pdf",
+     "pagina": 32,
+     "fragmento": "o provisional dentro del vehículo de \ncualquier dispositivo electrónico que reproduzca imágenes o videos con fines de \nentretenimiento visual; salvo que ocurra alguno de los siguientes supuestos: \n \n1) Que los dispositivos se encuentren instalados, de manera tal, que solo los \nocupantes de los asientos posteriores puedan ver la imagen o el video que se \nreproduzca. \n \n2) Que los dispositivos sean instalados de manera provisional, mientras el vehículo se \nencuentre estacionado y con el motor apag…"
+    },
+    {
+     "pregunta": "Según la infracción G. 18a, ¿cuándo está permitido conducir un vehículo sin que ambas manos estén sobre el volante de dirección?",
+     "opciones": [
+      "En carreteras de línea recta y sin tráfico.",
+      "Cuando sea necesario realizar los cambios de velocidad o accionar otros comandos.",
+      "En ningún momento bajo ninguna circunstancia.",
+      "Cuando el conductor esté operando un dispositivo móvil."
+     ],
+     "correcta": 1,
+     "explicacion": "La norma exceptúa de la obligación de tener ambas manos en el volante cuando es necesario realizar los cambios de velocidad o accionar otros comandos.",
+     "articulo": "Artículo 85",
+     "fuente": "reglamento.pdf",
+     "pagina": 32,
+     "fragmento": "o provisional dentro del vehículo de \ncualquier dispositivo electrónico que reproduzca imágenes o videos con fines de \nentretenimiento visual; salvo que ocurra alguno de los siguientes supuestos: \n \n1) Que los dispositivos se encuentren instalados, de manera tal, que solo los \nocupantes de los asientos posteriores puedan ver la imagen o el video que se \nreproduzca. \n \n2) Que los dispositivos sean instalados de manera provisional, mientras el vehículo se \nencuentre estacionado y con el motor apag…"
+    },
+    {
+     "pregunta": "De acuerdo con el Artículo 85, ¿qué condición deben cumplir los aparatos de ayuda para maniobras de conducción (como GPS o mapas) al ser instalados en el vehículo?",
+     "opciones": [
+      "Deben reproducir videos musicales de forma continua.",
+      "Deben instalarse de modo tal que no obstaculicen la visibilidad del conductor mientras conduce.",
+      "Deben estar desconectados mientras el vehículo esté en movimiento.",
+      "Deben ubicarse únicamente en los asientos posteriores."
+     ],
+     "correcta": 1,
+     "explicacion": "El texto señala que la instalación de estos aparatos y sistemas debe realizarse de modo tal que no obstaculice la visibilidad del conductor mientras conduce.",
+     "articulo": "Artículo 85",
+     "fuente": "reglamento.pdf",
+     "pagina": 32,
+     "fragmento": "o provisional dentro del vehículo de \ncualquier dispositivo electrónico que reproduzca imágenes o videos con fines de \nentretenimiento visual; salvo que ocurra alguno de los siguientes supuestos: \n \n1) Que los dispositivos se encuentren instalados, de manera tal, que solo los \nocupantes de los asientos posteriores puedan ver la imagen o el video que se \nreproduzca. \n \n2) Que los dispositivos sean instalados de manera provisional, mientras el vehículo se \nencuentre estacionado y con el motor apag…"
+    },
+    {
+     "pregunta": "¿Cuál es una condición obligatoria para transportar a una niña o niño en un ciclo?",
+     "opciones": [
+      "Que el niño o niña conduzca el ciclo",
+      "Que el ciclo tenga un motor incorporado",
+      "Que el conductor del ciclo sea mayor de edad",
+      "Que el remolque supere el 50% del peso del ciclo"
+     ],
+     "correcta": 2,
+     "explicacion": "El reglamento establece que únicamente pueden transportarse en ciclo una niña o niño cuando el/la conductor/a del ciclo sea mayor de edad, además de cumplir con el equipamiento y características físicas correspondientes.",
+     "articulo": "Artículo 106-F",
+     "fuente": "reglamento.pdf",
+     "pagina": 39,
+     "fragmento": "Artículo 106-F. Disposiciones vinculadas al número de personas y \nremolques \n \n106-F.1. Los ciclos no deben usarse para llevar mayor número de personas que \naquél para las que fueron diseñadas y equipadas. \n \n106-F.2 Únicamente pueden transportarse en ciclo una niña o niño cuando se \ncumpla con lo siguiente: \n \na) Los ciclos se encuentren debidamente equipados (asiento) y la niña o niño \ntransportado cuenten con los elementos de seguridad (casco y prenda \nretrorreflectante). \nb) La talla y peso …"
+    },
+    {
+     "pregunta": "Según las disposiciones sobre remolques en ciclos, ¿cuál de las siguientes afirmaciones es correcta respecto a su peso?",
+     "opciones": [
+      "Debe ser exactamente igual al peso del ciclo",
+      "Debe superar obligatoriamente el 50 % del peso total del ciclo",
+      "De preferencia, no debe superar el 50 % del peso total del ciclo",
+      "No existe ninguna recomendación sobre su peso"
+     ],
+     "correcta": 2,
+     "explicacion": "El fragmento indica como condición para arrastrar un remolque que, de preferencia, este no supere el 50 % del peso total del ciclo.",
+     "articulo": "Artículo 106-F",
+     "fuente": "reglamento.pdf",
+     "pagina": 39,
+     "fragmento": "Artículo 106-F. Disposiciones vinculadas al número de personas y \nremolques \n \n106-F.1. Los ciclos no deben usarse para llevar mayor número de personas que \naquél para las que fueron diseñadas y equipadas. \n \n106-F.2 Únicamente pueden transportarse en ciclo una niña o niño cuando se \ncumpla con lo siguiente: \n \na) Los ciclos se encuentren debidamente equipados (asiento) y la niña o niño \ntransportado cuenten con los elementos de seguridad (casco y prenda \nretrorreflectante). \nb) La talla y peso …"
+    }
+   ]
+  },
+  "adelantamiento-y-giros": {
+   "titulo": "Adelantamiento y giros",
+   "palabras": [
+    "adelantar",
+    "adelantamiento",
+    "giro",
+    "giros",
+    "curva",
+    "retorno"
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Cuál es una de las prohibiciones para adelantar en una vía de doble sentido de circulación?",
+     "opciones": [
+      "Cuando el vehículo de adelante circule a baja velocidad",
+      "Cuando se realice la maniobra en horario nocturno",
+      "Cuando se aproxime a un paso de peatones",
+      "Cuando se circule por una avenida principal pavimentada"
+     ],
+     "correcta": 2,
+     "explicacion": "El Artículo 171 establece expresamente que está prohibido adelantar cuando el conductor se aproxime a un paso de peatones.",
+     "articulo": "Artículo 171",
+     "fuente": "reglamento.pdf",
+     "pagina": 52,
+     "fragmento": "Artículo 171.- Prohibiciones para adelantar. \n \nEl conductor de un vehículo que transite en una vía de doble sentido de circulación, \nde dos o más carriles por sentido, no debe adelantar a otro vehículo cuando: \n \n1) La señalización lo prohíba;\n2) Ingrese a una intersección, salvo en Carreteras; \n \n3) Se aproxime a un cruce a nivel o lo atraviese; \n \n4) Circule en puentes, viaductos o túneles; \n \n5) Se aproxime a un paso de peatones. \n \n6) Se aproxime a una curva. \n \n7) Se aproxime a la cima de …"
+    },
+    {
+     "pregunta": "Para realizar un giro a la izquierda, ¿cómo debe ubicar el conductor su vehículo previamente?",
+     "opciones": [
+      "En cualquier carril siempre que use las luces intermitentes",
+      "En el carril de circulación de la izquierda con suficiente antelación",
+      "En el carril central de la vía",
+      "En el carril de la derecha con anticipación"
+     ],
+     "correcta": 1,
+     "explicacion": "El Artículo 198 indica que para girar a la izquierda, el conductor debe ubicar previamente el vehículo en el carril de circulación de la izquierda con suficiente antelación.",
+     "articulo": "Artículo 198",
+     "fuente": "reglamento.pdf",
+     "pagina": 56,
+     "fragmento": "Artículo 198.- Giro a la izquierda.\nPara girar a la izquierda, el conductor debe previamente ubicar con suficiente \nantelación, el vehículo que conduce en el carril de circulación de la izquierda y hacer la \nseñal con las luces direccionales del vehículo, de volteo a la izquierda, hasta que culmine \nla maniobra. Debe girar a una velocidad moderada e ingresar a la otra vía por el carril \nizquierdo de ésta."
+    },
+    {
+     "pregunta": "En vías de dos carriles con tránsito en un solo sentido, ¿cuándo puede un conductor adelantar a otro por la derecha?",
+     "opciones": [
+      "Únicamente cuando se trate de un vehículo de transporte público",
+      "Cuando tenga prisa por llegar a su destino y la vía esté despejada",
+      "Cuando la policía de tránsito lo autorice expresamente",
+      "Cuando el conductor del vehículo precedente haya indicado la intención de girar o detenerse a su izquierda"
+     ],
+     "correcta": 3,
+     "explicacion": "El Artículo 173 permite adelantar por la derecha si el vehículo precedente ha indicado la intención de girar o detenerse a su izquierda y los vehículos del carril izquierdo no avanzan o lo hacen con lentitud.",
+     "articulo": "Artículo 173",
+     "fuente": "reglamento.pdf",
+     "pagina": 53,
+     "fragmento": "Artículo 173.- Adelantamiento en vías de dos carriles con tránsito en un solo \nsentido. \n \nEn vías con dos o más carriles de circulación, con el mismo sentido, un conductor sólo \npuede adelantar o sobrepasar con el vehículo que conduce a otro vehículo por la \nderecha cuando: \n \n1) El conductor del vehículo que lo precede ha indicado la intención de girar o \ndetenerse a su izquierda; y, \n \n2) Los vehículos que ocupen el carril de la izquierda no avancen o lo hagan con \nlentitud. \n \nEn ambos casos…"
+    },
+    {
+     "pregunta": "Según la normativa sobre adelantamiento a ciclos, ¿por dónde deben efectuar dicha maniobra los vehículos automotores?",
+     "opciones": [
+      "Por el arcén o berma de la carretera",
+      "Por cualquier carril que se encuentre libre",
+      "Por el carril de la izquierda",
+      "Por el carril de la derecha exclusivamente"
+     ],
+     "correcta": 2,
+     "explicacion": "El Artículo 174-A dispone que los vehículos automotores que adelanten a ciclos deben efectuar la maniobra por el carril de la izquierda.",
+     "articulo": "Artículo 174-A",
+     "fuente": "reglamento.pdf",
+     "pagina": 54,
+     "fragmento": "Artículo 174-A. Adelantamiento a ciclos \n \nLos vehículos automotores que adelanten o sobrepasen a ciclos que circulen en la \ncalzada deben efectuar dicha maniobra por el carril de la izquierda y retornando al carril \noriginal una vez concluida la maniobra, observando las reglas de adelantamiento dispuestas \npor este Reglamento. (*) \n \n(*) Artículo incorporado por la Segunda Disposición Complementaria Modificatoria del Decreto Supremo \nNº 012-2020-MTC, publicada el 03 junio 2020."
+    },
+    {
+     "pregunta": "En vías de doble sentido de circulación, ¿está permitido adelantar al ingresar a una intersección?",
+     "opciones": [
+      "Sí, si la velocidad es reducida",
+      "No, salvo en carreteras",
+      "Sí, en cualquier tipo de intersección",
+      "No está permitido bajo ninguna circunstancia"
+     ],
+     "correcta": 1,
+     "explicacion": "El Artículo 171 prohíbe adelantar al ingresar a una intersección, estableciendo como única excepción los casos en que sea en carreteras.",
+     "articulo": "Artículo 171",
+     "fuente": "reglamento.pdf",
+     "pagina": 52,
+     "fragmento": "Artículo 171.- Prohibiciones para adelantar. \n \nEl conductor de un vehículo que transite en una vía de doble sentido de circulación, \nde dos o más carriles por sentido, no debe adelantar a otro vehículo cuando: \n \n1) La señalización lo prohíba;\n2) Ingrese a una intersección, salvo en Carreteras; \n \n3) Se aproxime a un cruce a nivel o lo atraviese; \n \n4) Circule en puentes, viaductos o túneles; \n \n5) Se aproxime a un paso de peatones. \n \n6) Se aproxime a una curva. \n \n7) Se aproxime a la cima de …"
+    },
+    {
+     "pregunta": "De acuerdo con las normas para adelantar en vías de dos carriles con tránsito en doble sentido, ¿qué debe constatar el conductor respecto al vehículo que lo antecede?",
+     "opciones": [
+      "Que el vehículo que lo antecede no haya indicado el propósito de adelantar a un tercero.",
+      "Que el vehículo que lo antecede haya encendido las luces intermitentes de emergencia.",
+      "Que el vehículo que lo antecede se encuentre detenido en la vía.",
+      "Que el vehículo que lo antecede circule a baja velocidad."
+     ],
+     "correcta": 0,
+     "explicacion": "El reglamento establece que se debe constatar que el vehículo que antecede al conductor no haya indicado el propósito de adelantar a un tercero antes de iniciar la maniobra.",
+     "articulo": "Artículo 169",
+     "fuente": "reglamento.pdf",
+     "pagina": 52,
+     "fragmento": "Artículo 169.- Adelantamiento en vías de dos carriles con tránsito en doble sentido. \n \nEl Conductor de un vehículo que sigue a otro en una vía de dos carriles con tránsito \nen doble sentido, puede adelantarlo por el carril izquierdo de la misma, sujeto a las \nsiguientes precauciones: \n \n1) Constatar que a su izquierda, la vía está libre en una distancia suficiente para evitar \ntodo riesgo. \n \n2) Tener la visibilidad suficiente y no iniciar la maniobra, si se aproxima a una \nintersección, curva,…"
+    },
+    {
+     "pregunta": "¿Qué obligación tiene el conductor de un vehículo que realiza un giro a la izquierda, a la derecha, en “U” o cambia de carril?",
+     "opciones": [
+      "Tocar la bocina para alertar a los transeúntes.",
+      "Acelerar para despejar rápidamente la vía.",
+      "Ceder el derecho de paso a los demás vehículos y a los peatones.",
+      "Encender las luces altas de forma intermitente."
+     ],
+     "correcta": 2,
+     "explicacion": "La regla general determina que al girar o cambiar de carril se debe ceder el derecho de paso tanto a los demás vehículos como a los peatones.",
+     "articulo": "Artículo 195",
+     "fuente": "reglamento.pdf",
+     "pagina": 56,
+     "fragmento": "Artículo 195.- Regla general. \n \nEl conductor de un vehículo que gira a la izquierda a la derecha, o en “U” o cambia de \ncarril, debe ceder el derecho de paso a los demás vehículos y a los peatones."
+    },
+    {
+     "pregunta": "En una vía de doble sentido de circulación con dos o más carriles por sentido, ¿en cuál de los siguientes lugares está prohibido adelantar a otro vehículo?",
+     "opciones": [
+      "En vías rectas con visibilidad total.",
+      "Cuando se circule en puentes, viaductos o túneles.",
+      "En zonas urbanas con límite de velocidad de 40 km/h.",
+      "Cuando no existan señales verticales que lo autoricen expresamente."
+     ],
+     "correcta": 1,
+     "explicacion": "El artículo prohíbe expresamente adelantar cuando se circula en puentes, viaductos o túneles.",
+     "articulo": "Artículo 171",
+     "fuente": "reglamento.pdf",
+     "pagina": 52,
+     "fragmento": "Artículo 171.- Prohibiciones para adelantar. \n \nEl conductor de un vehículo que transite en una vía de doble sentido de circulación, \nde dos o más carriles por sentido, no debe adelantar a otro vehículo cuando: \n \n1) La señalización lo prohíba;\n2) Ingrese a una intersección, salvo en Carreteras; \n \n3) Se aproxime a un cruce a nivel o lo atraviese; \n \n4) Circule en puentes, viaductos o túneles; \n \n5) Se aproxime a un paso de peatones. \n \n6) Se aproxime a una curva. \n \n7) Se aproxime a la cima de …"
+    },
+    {
+     "pregunta": "En vías con dos o más carriles de circulación con el mismo sentido, ¿bajo qué condición se puede adelantar a otro vehículo por la derecha?",
+     "opciones": [
+      "Cuando se transite a una velocidad superior a los 80 kilómetros por hora.",
+      "Cuando la policía de tránsito lo autorice mediante señales manuales.",
+      "Cuando el carril izquierdo esté completamente libre de vehículos.",
+      "Cuando el conductor del vehículo que lo precede haya indicado la intención de girar o detenerse a su izquierda."
+     ],
+     "correcta": 3,
+     "explicacion": "Se permite adelantar por la derecha si el vehículo precedente ha indicado su intención de girar o detenerse a la izquierda y si los vehículos del carril izquierdo no avanzan o lo hacen con lentitud.",
+     "articulo": "Artículo 173",
+     "fuente": "reglamento.pdf",
+     "pagina": 53,
+     "fragmento": "Artículo 173.- Adelantamiento en vías de dos carriles con tránsito en un solo \nsentido. \n \nEn vías con dos o más carriles de circulación, con el mismo sentido, un conductor sólo \npuede adelantar o sobrepasar con el vehículo que conduce a otro vehículo por la \nderecha cuando: \n \n1) El conductor del vehículo que lo precede ha indicado la intención de girar o \ndetenerse a su izquierda; y, \n \n2) Los vehículos que ocupen el carril de la izquierda no avancen o lo hagan con \nlentitud. \n \nEn ambos casos…"
+    },
+    {
+     "pregunta": "Durante un adelantamiento en vías de dos carriles con tránsito en doble sentido, ¿qué debe hacer el conductor una vez finalizada la maniobra?",
+     "opciones": [
+      "Retornar al carril de la derecha, efectuando la señal direccional de giro a la derecha.",
+      "Detener el vehículo en el arcén para verificar el estado del motor.",
+      "Continuar circulando por el carril izquierdo hasta la siguiente intersección.",
+      "Encender las luces de emergencia y reducir la velocidad a la mitad."
+     ],
+     "correcta": 0,
+     "explicacion": "El procedimiento final para completar el adelantamiento consiste en retornar al carril derecho utilizando la respectiva señal direccional de giro.",
+     "articulo": "Artículo 169",
+     "fuente": "reglamento.pdf",
+     "pagina": 52,
+     "fragmento": "Artículo 169.- Adelantamiento en vías de dos carriles con tránsito en doble sentido. \n \nEl Conductor de un vehículo que sigue a otro en una vía de dos carriles con tránsito \nen doble sentido, puede adelantarlo por el carril izquierdo de la misma, sujeto a las \nsiguientes precauciones: \n \n1) Constatar que a su izquierda, la vía está libre en una distancia suficiente para evitar \ntodo riesgo. \n \n2) Tener la visibilidad suficiente y no iniciar la maniobra, si se aproxima a una \nintersección, curva,…"
+    },
+    {
+     "pregunta": "¿Por qué carril deben efectuar los vehículos automotores la maniobra de adelantar o sobrepasar a ciclos que circulan en la calzada?",
+     "opciones": [
+      "Por el carril de la izquierda, retornando al carril original al concluir.",
+      "Por el carril central de la vía.",
+      "Por cualquier carril siempre que no haya tráfico.",
+      "Por el carril de la derecha exclusivamente."
+     ],
+     "correcta": 0,
+     "explicacion": "Los vehículos automotores que adelantan a ciclos deben efectuar la maniobra por el carril de la izquierda y retornar al carril original al concluir.",
+     "articulo": "Artículo 174-A",
+     "fuente": "reglamento.pdf",
+     "pagina": 54,
+     "fragmento": "Artículo 174-A. Adelantamiento a ciclos \n \nLos vehículos automotores que adelanten o sobrepasen a ciclos que circulen en la \ncalzada deben efectuar dicha maniobra por el carril de la izquierda y retornando al carril \noriginal una vez concluida la maniobra, observando las reglas de adelantamiento dispuestas \npor este Reglamento. (*) \n \n(*) Artículo incorporado por la Segunda Disposición Complementaria Modificatoria del Decreto Supremo \nNº 012-2020-MTC, publicada el 03 junio 2020."
+    },
+    {
+     "pregunta": "¿Cuándo está prohibido que un conductor efectúe la maniobra de girar a la izquierda?",
+     "opciones": [
+      "En cualquier vía de doble sentido.",
+      "Cuando haya mucho tráfico en la vía.",
+      "Únicamente durante las horas de la noche.",
+      "Cuando exista algún dispositivo de control de tránsito que lo prohíba."
+     ],
+     "correcta": 3,
+     "explicacion": "El reglamento establece que el conductor no debe girar a la izquierda si existe algún dispositivo de control de tránsito que lo prohíba.",
+     "articulo": "Artículo 200",
+     "fuente": "reglamento.pdf",
+     "pagina": 57,
+     "fragmento": "Artículo 200.- Prohibición de efectuar giro a la izquierda. \n \nEl conductor no debe efectuar la maniobra de girar a la izquierda el vehículo que \nconduce, si existe algún dispositivo de control de tránsito que lo prohíba."
+    }
+   ]
+  },
+  "estacionamiento-y-detencion": {
+   "titulo": "Estacionamiento y detención",
+   "palabras": [
+    "estacionar",
+    "estacionamiento",
+    "detencion",
+    "parar",
+    "paradero"
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Cuál es la distancia máxima permitida respecto al borde de la acera para efectuar la detención al ascender o descender personas de un vehículo particular?",
+     "opciones": [
+      "A no más de 10 centímetros",
+      "A no más de 15 centímetros",
+      "A no más de 20 centímetros",
+      "A no más de 30 centímetros"
+     ],
+     "correcta": 2,
+     "explicacion": "El reglamento establece que la detención para el ascenso o descenso debe efectuarse a no más de 20 centímetros del borde de la acera y en paralelo a la misma.",
+     "articulo": "Artículo 207",
+     "fuente": "reglamento.pdf",
+     "pagina": 58,
+     "fragmento": "Artículo 207.- Ascenso y descenso de vehículo automotor. \n \nEl ascenso o descenso de personas de un vehículo automotor de servicio particular o \nde un vehículo de transporte no regular de pasajeros, está permitido en la vía pública, \nsiempre y cuando no signifique peligro u obstaculice la circulación. La detención del \nvehículo debe efectuarse en el sentido de la circulación en el carril derecho de la vía, \nutilizando luces intermitentes a no más de 20 centímetros del borde de la acera y en \npar…"
+    },
+    {
+     "pregunta": "Según el reglamento, ¿en qué sentido y carril debe efectuarse la detención de un vehículo para el ascenso o descenso de pasajeros?",
+     "opciones": [
+      "En el sentido de la circulación en el carril izquierdo",
+      "En cualquier carril siempre que use luces intermitentes",
+      "En sentido contrario a la circulación en el carril derecho",
+      "En el sentido de la circulación en el carril derecho de la vía"
+     ],
+     "correcta": 3,
+     "explicacion": "La detención debe efectuarse obligatoriamente en el sentido de la circulación y en el carril derecho de la vía.",
+     "articulo": "Artículo 207",
+     "fuente": "reglamento.pdf",
+     "pagina": 58,
+     "fragmento": "Artículo 207.- Ascenso y descenso de vehículo automotor. \n \nEl ascenso o descenso de personas de un vehículo automotor de servicio particular o \nde un vehículo de transporte no regular de pasajeros, está permitido en la vía pública, \nsiempre y cuando no signifique peligro u obstaculice la circulación. La detención del \nvehículo debe efectuarse en el sentido de la circulación en el carril derecho de la vía, \nutilizando luces intermitentes a no más de 20 centímetros del borde de la acera y en \npar…"
+    },
+    {
+     "pregunta": "De acuerdo con la normativa, ¿en cuál de las siguientes situaciones se considera que un vehículo automotor se encuentra detenido?",
+     "opciones": [
+      "Cuando transita por pasos peatonales autorizados",
+      "Cuando circula a baja velocidad por congestión vehicular",
+      "Cuando se encuentra inmovilizado para cargar o descargar mercancías",
+      "Cuando está estacionado en una terminal de transporte"
+     ],
+     "correcta": 2,
+     "explicacion": "Se considera que un vehículo está detenido cuando se encuentra inmovilizado en la vía para recoger/dejar pasajeros o para cargar/descargar mercancías.",
+     "articulo": "Artículo 203",
+     "fuente": "reglamento.pdf",
+     "pagina": 57,
+     "fragmento": "Artículo 203.- Detención. \n \nSe considera que un vehículo automotor se ha detenido, cuando se encuentre \ninmovilizado en la vía, por los siguientes motivos: \n \n1) Cuando se recoge o deja pasajeros; \n \n2) Para cargar o descargar mercancías;"
+    },
+    {
+     "pregunta": "¿Quiénes deben determinar los estacionamientos externos en los terminales o estaciones de ruta del servicio público de transporte de pasajeros?",
+     "opciones": [
+      "La administración municipal local exclusivamente",
+      "La Autoridad competente",
+      "Los conductores de las unidades",
+      "Los operadores de la empresa de transporte"
+     ],
+     "correcta": 1,
+     "explicacion": "El reglamento señala explícitamente que los estacionamientos externos deben ser determinados por la Autoridad competente.",
+     "articulo": "Artículo 218",
+     "fuente": "reglamento.pdf",
+     "pagina": 61,
+     "fragmento": "Artículo 218.- Estacionamiento en terminales o estaciones de ruta. \n \nEn los terminales o estaciones de ruta de vehículos del servicio público de transporte \nde pasajeros, tanto urbano como nacional, los estacionamientos externos, deben ser \ndeterminados por la Autoridad competente."
+    },
+    {
+     "pregunta": "¿Qué vehículos tienen prohibido estacionar en la infraestructura ciclovial según las disposiciones del reglamento?",
+     "opciones": [
+      "Solo los vehículos de servicio público de pasajeros",
+      "Cualquier tipo de vehículo sin excepción",
+      "Todos los vehículos automotores particulares y de carga",
+      "Aquellos vehículos que no se encuentren comprendidos en la definición de ciclos"
+     ],
+     "correcta": 3,
+     "explicacion": "Está prohibido estacionar en la infraestructura ciclovial a aquellos vehículos que no se encuentren comprendidos en la definición de ciclos.",
+     "articulo": "Artículo 138",
+     "fuente": "reglamento.pdf",
+     "pagina": 45,
+     "fragmento": "Artículo 138.- Prohibición de estacionar y/o transitar \n138.1 Está prohibido estacionar y/o transitar vehículos en las aceras, pasajes, áreas \nverdes, pasos peatonales y demás lugares donde se indique la prohibición. \n138.2 Está prohibido estacionar en la infraestructura ciclovial, aquellos vehículos que \nno se encuentren comprendidos en la definición de ciclos establecida en el artículo 2 del \npresente Reglamento. (*) \n(*) Artículo modificado por la Primera Disposición Complementaria Modificato…"
+    },
+    {
+     "pregunta": "¿En qué condición se considera que un vehículo automotor se ha estacionado?",
+     "opciones": [
+      "Cuando se encuentre detenido únicamente por fallas mecánicas.",
+      "Cuando permanezca detenido por más de cinco minutos en cualquier zona.",
+      "Cuando el conductor apague el motor en la vía pública.",
+      "Cuando se encuentre inmovilizado, por cualquier motivo no contemplado en los Artículos anteriores."
+     ],
+     "correcta": 3,
+     "explicacion": "Se considera que un vehículo automotor se ha estacionado cuando está inmovilizado por cualquier motivo no contemplado en los artículos anteriores.",
+     "articulo": "Artículo 205",
+     "fuente": "reglamento.pdf",
+     "pagina": 58,
+     "fragmento": "Artículo 205.- Estacionamiento. \n \nSe considera que un vehículo automotor se ha estacionado, cuando se encuentre \ninmovilizado, por cualquier motivo no contemplado en los Artículos anteriores. \n \n“Artículo 206.- Uso de paraderos. \n \nLa autoridad municipal está obligada a determinar y autorizar la instalación de \nparaderos en las rutas establecidas para el transporte público regular urbano de \npasajeros. \n \nUna vez instalados o demarcados los paraderos conforme al Manual de Dispositivos \nde Contr…"
+    },
+    {
+     "pregunta": "De acuerdo con las normas de uso de paraderos para el transporte público regular urbano, ¿a qué distancia máxima del borde de la acera debe realizarse?",
+     "opciones": [
+      "A no más de 50 centímetros.",
+      "A no más de 15 centímetros.",
+      "A no más de 10 centímetros.",
+      "A no más de 20 centímetros."
+     ],
+     "correcta": 3,
+     "explicacion": "El uso de paraderos debe realizarse utilizando el carril derecho de la vía, a no más de 20 cm del borde de la acera y paralelo a la misma.",
+     "articulo": "Artículo 205",
+     "fuente": "reglamento.pdf",
+     "pagina": 58,
+     "fragmento": "Artículo 205.- Estacionamiento. \n \nSe considera que un vehículo automotor se ha estacionado, cuando se encuentre \ninmovilizado, por cualquier motivo no contemplado en los Artículos anteriores. \n \n“Artículo 206.- Uso de paraderos. \n \nLa autoridad municipal está obligada a determinar y autorizar la instalación de \nparaderos en las rutas establecidas para el transporte público regular urbano de \npasajeros. \n \nUna vez instalados o demarcados los paraderos conforme al Manual de Dispositivos \nde Contr…"
+    },
+    {
+     "pregunta": "¿Cuál es la distancia mínima permitida para estacionar un vehículo frente a las entradas de hospitales, centros de asistencia médica o hidrantes?",
+     "opciones": [
+      "A una distancia menor de 5 metros.",
+      "A una distancia menor de 20 metros.",
+      "A una distancia menor de 10 metros.",
+      "A una distancia menor de 3 metros."
+     ],
+     "correcta": 0,
+     "explicacion": "Está prohibido estacionar a una distancia menor de 5 metros de una bocacalle, de las entradas de hospitales o centros de asistencia médica, cuerpos de bomberos o de hidrantes.",
+     "articulo": "Artículo 215",
+     "fuente": "reglamento.pdf",
+     "pagina": 59,
+     "fragmento": "Artículo 215.- Prohibición de estacionamiento. \n \nEstá prohibido que los conductores estacionen los vehículos que conducen en los \nsiguientes casos: \n \na) En los lugares en que las señales lo prohíban; \n \nb) Sobre las aceras, pasos peatonales y rampas destinadas a la circulación de \npersonas minusválidas; \n \nc) En doble fila, respecto a otros vehículos ya estacionados, parados o detenidos \njunto a la acera, cuneta o borde exterior; \n \nd) Al costado antes o después de cualquier obstrucción de trá…"
+    },
+    {
+     "pregunta": "En zonas urbanas, ¿bajo qué condición está permitido el estacionamiento de vehículos como camiones, remolques o volquetes en vías públicas?",
+     "opciones": [
+      "En cualquier vía pública siempre que no obstruyan el carril izquierdo.",
+      "En cualquier área residencial si el peso es menor a tres toneladas.",
+      "En los lugares que habilite para tal fin la Autoridad competente mediante la señalización pertinente.",
+      "Únicamente durante los horarios nocturnos."
+     ],
+     "correcta": 2,
+     "explicacion": "Sólo está permitido el estacionamiento de dichos vehículos en vías públicas de zona urbana en los lugares que habilite para tal fin la Autoridad competente, mediante la señalización pertinente.",
+     "articulo": "Artículo 216",
+     "fuente": "reglamento.pdf",
+     "pagina": 60,
+     "fragmento": "Artículo 216.- Estacionamiento en vías públicas de zona urbana. \n \nSólo está permitido el estacionamiento en vías públicas de zona urbana, de vehículos \nde la clasificación ómnibus, microbús, casa rodante, camión, remolque, semirremolque, \nplataforma, tanque, tracto camión, trailer, volquete o furgón, en los lugares que habilite \npara tal fin la Autoridad competente, mediante la señalización pertinente."
+    },
+    {
+     "pregunta": "¿Qué institución tiene la facultad de realizar la remoción de un vehículo por razones de seguridad únicamente en emergencias de su competencia?",
+     "opciones": [
+      "La Policía Nacional del Perú.",
+      "El Ministerio de Transportes y Comunicaciones.",
+      "La autoridad municipal de transporte.",
+      "El Cuerpo General de Bomberos Voluntarios del Perú."
+     ],
+     "correcta": 3,
+     "explicacion": "Es facultad del Cuerpo General de Bomberos Voluntarios del Perú la remoción de un vehículo por razones de seguridad, sólo en emergencias de su competencia.",
+     "articulo": "Artículo 297",
+     "fuente": "reglamento.pdf",
+     "pagina": 75,
+     "fragmento": "erviniente. \n \nEl traslado del vehículo lo realiza el conductor o, en caso éste se niegue, el efectivo \nde la Policía Nacional del Perú debe ordenar el traslado del vehículo a cuenta del \npropietario. Una vez en el local policial se debe levantar un Acta en la que se dejará \nconstancia del estado del vehículo entregándose una copia al conductor o encargado del \nmismo\nEl comisario de la Policía Nacional del Perú será responsable del vehículo en tanto \npermanezca retenido en las instalaciones de l…"
+    },
+    {
+     "pregunta": "¿Cuál es la distancia mínima permitida para estacionar un vehículo cerca de las entradas de hospitales o centros de asistencia médica?",
+     "opciones": [
+      "Menos de tres (3) metros",
+      "Menos de diez (10) metros",
+      "Menos de cinco (5) metros",
+      "Menos de veinte (20) metros"
+     ],
+     "correcta": 2,
+     "explicacion": "El reglamento establece que está prohibido estacionar a una distancia menor de cinco metros de las entradas de hospitales o centros de asistencia médica.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "G. 43 Estacionar a una distancia menor \nde cinco (5) metros de una \nbocacalle, de las entradas de \nhospitales o centros de asistencia \nmédica, cuerpos de bomberos o de \nhidrantes de servicio contra \nincendios, salvo los vehículos \nrelacionados a la función del local. \nGrave Multa 8% UIT Remoción del \nvehículo \n \nG. 44 Estacionar a menos de tres (3) \nmetros de las puertas de \nestablecimientos educacionales, \nteatros, iglesias y hoteles, salvo los \nvehículos relacionados a la función \ndel local. \n…"
+    },
+    {
+     "pregunta": "Según el Artículo 216, ¿dónde está permitido el estacionamiento de ómnibus, camiones o remolques en vías públicas de zona urbana?",
+     "opciones": [
+      "En cualquier vía pública que no tenga señalización prohibida",
+      "Frente a establecimientos educacionales y hoteles",
+      "En los lugares habilitados para tal fin por la Autoridad competente mediante la señalización pertinente",
+      "A más de diez metros de cualquier cruce peatonal"
+     ],
+     "correcta": 2,
+     "explicacion": "El estacionamiento de estos vehículos pesados solo está permitido en los lugares que habilite para tal fin la Autoridad competente mediante la señalización pertinente.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "G. 43 Estacionar a una distancia menor \nde cinco (5) metros de una \nbocacalle, de las entradas de \nhospitales o centros de asistencia \nmédica, cuerpos de bomberos o de \nhidrantes de servicio contra \nincendios, salvo los vehículos \nrelacionados a la función del local. \nGrave Multa 8% UIT Remoción del \nvehículo \n \nG. 44 Estacionar a menos de tres (3) \nmetros de las puertas de \nestablecimientos educacionales, \nteatros, iglesias y hoteles, salvo los \nvehículos relacionados a la función \ndel local. \n…"
+    }
+   ]
+  },
+  "infracciones-y-sanciones": {
+   "titulo": "Infracciones y sanciones",
+   "palabras": [
+    "infraccion",
+    "sancion",
+    "multa",
+    "papeleta",
+    "puntos"
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Cuál es la sanción correspondiente a la infracción M. 40 por conducir un vehículo con la licencia de conducir vencida?",
+     "opciones": [
+      "Suspensión de la licencia por un año",
+      "Multa del 5% de la UIT y retención del vehículo",
+      "Multa del 12% de la UIT y retención del vehículo",
+      "Cancelación e inhabilitación definitiva"
+     ],
+     "correcta": 1,
+     "explicacion": "El fragmento especifica que la infracción M.40 por conducir con licencia vencida se sanciona con multa del 5% de la UIT y retención del vehículo.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "casionar un accidente \nde tránsito con daños personales \ninobservando las normas de tránsito \ndispuestas en el presente \nReglamento. \nMuy Grave Suspensión de la \nlicencia de conducir por \nun (1) año \nInternamiento del \nVehículo y \nRetención de la \nLicencia \nPropietario \nM. 38 Conducir un vehículo para el \nservicio de transporte público y \nocasionar un accidente de tránsito \ncon daños personales inobservando \nlas normas de tránsito dispuestas \npor el presente Reglamento. \nMuy Grave Suspensión de …"
+    },
+    {
+     "pregunta": "Según el Artículo 335, ¿qué porcentaje del importe de la infracción se puede abonar dentro de los cinco días hábiles contados a partir del día siguiente de la notificación?",
+     "opciones": [
+      "El treinta y tres por ciento (33%)",
+      "El cinco por ciento (5%)",
+      "El diecisiete por ciento (17%)",
+      "El doce por ciento (12%)"
+     ],
+     "correcta": 2,
+     "explicacion": "El texto indica que se puede abonar el diecisiete por ciento (17%) del importe dentro de los cinco días hábiles contados a partir del día siguiente de su notificación.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "casionar un accidente \nde tránsito con daños personales \ninobservando las normas de tránsito \ndispuestas en el presente \nReglamento. \nMuy Grave Suspensión de la \nlicencia de conducir por \nun (1) año \nInternamiento del \nVehículo y \nRetención de la \nLicencia \nPropietario \nM. 38 Conducir un vehículo para el \nservicio de transporte público y \nocasionar un accidente de tránsito \ncon daños personales inobservando \nlas normas de tránsito dispuestas \npor el presente Reglamento. \nMuy Grave Suspensión de …"
+    },
+    {
+     "pregunta": "¿Cuál es la sanción para un conductor de transporte público que ocasiona un accidente de tránsito con daños personales inobservando las normas de tránsito?",
+     "opciones": [
+      "Suspensión de la licencia de conducir por un (1) año",
+      "Multa de 1.5 UIT",
+      "Suspensión de la licencia de conducir por tres (3) años",
+      "Cancelación e inhabilitación definitiva"
+     ],
+     "correcta": 2,
+     "explicacion": "Para el caso del servicio de transporte público (M. 38), la sanción es la suspensión de la licencia de conducir por tres (3) años, además de internamiento del vehículo y retención de la licencia.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "casionar un accidente \nde tránsito con daños personales \ninobservando las normas de tránsito \ndispuestas en el presente \nReglamento. \nMuy Grave Suspensión de la \nlicencia de conducir por \nun (1) año \nInternamiento del \nVehículo y \nRetención de la \nLicencia \nPropietario \nM. 38 Conducir un vehículo para el \nservicio de transporte público y \nocasionar un accidente de tránsito \ncon daños personales inobservando \nlas normas de tránsito dispuestas \npor el presente Reglamento. \nMuy Grave Suspensión de …"
+    },
+    {
+     "pregunta": "De acuerdo con las reglas de reducción de puntos, ¿cuántos puntos puede reducir un conductor hábil que no ha acumulado 100 puntos firmes y cumple con los requisitos establecidos?",
+     "opciones": [
+      "50 puntos",
+      "30 puntos",
+      "20 puntos",
+      "10 puntos"
+     ],
+     "correcta": 1,
+     "explicacion": "El reglamento establece que el conductor hábil que cumpla los requisitos podrá reducir 30 puntos tras acreditar su participación en el curso extraordinario.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "casionar un accidente \nde tránsito con daños personales \ninobservando las normas de tránsito \ndispuestas en el presente \nReglamento. \nMuy Grave Suspensión de la \nlicencia de conducir por \nun (1) año \nInternamiento del \nVehículo y \nRetención de la \nLicencia \nPropietario \nM. 38 Conducir un vehículo para el \nservicio de transporte público y \nocasionar un accidente de tránsito \ncon daños personales inobservando \nlas normas de tránsito dispuestas \npor el presente Reglamento. \nMuy Grave Suspensión de …"
+    },
+    {
+     "pregunta": "¿Qué sanción corresponde a la infracción M. 41 por circular, interrumpir y/o impedir el tránsito en situaciones de desastre natural o emergencia incumpliendo las disposiciones de la autoridad competente?",
+     "opciones": [
+      "Suspensión de la licencia por tres (3) años",
+      "Multa 5% UIT y retención del vehículo",
+      "Multa 1.5 UIT e inhabilitación para obtener licencia de conducir por un (1) año",
+      "Multa 12% UIT e internamiento del vehículo"
+     ],
+     "correcta": 2,
+     "explicacion": "El fragmento señala textualmente que la infracción M. 41 se sanciona con multa de 1.5 UIT e inhabilitación para obtener licencia de conducir por un (1) año.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "casionar un accidente \nde tránsito con daños personales \ninobservando las normas de tránsito \ndispuestas en el presente \nReglamento. \nMuy Grave Suspensión de la \nlicencia de conducir por \nun (1) año \nInternamiento del \nVehículo y \nRetención de la \nLicencia \nPropietario \nM. 38 Conducir un vehículo para el \nservicio de transporte público y \nocasionar un accidente de tránsito \ncon daños personales inobservando \nlas normas de tránsito dispuestas \npor el presente Reglamento. \nMuy Grave Suspensión de …"
+    },
+    {
+     "pregunta": "¿Cuál es el requisito adicional obligatorio que debe cumplir un conductor, además de cumplir el período de suspensión, para el levantamiento de dicha medida?",
+     "opciones": [
+      "Rendir un examen teórico de manejo obligatorio",
+      "Cursar el taller Cambiemos de Actitud",
+      "Obtener una nueva licencia de conducir",
+      "Pagar una multa adicional del 50% de la UIT"
+     ],
+     "correcta": 1,
+     "explicacion": "El fragmento establece que para el levantamiento de la medida de suspensión, adicionalmente a su cumplimiento, el conductor debe cursar el taller Cambiemos de Actitud.",
+     "articulo": "Artículo 313",
+     "fuente": "reglamento.pdf",
+     "pagina": 81,
+     "fragmento": "el Cuadro de Tipificación, \nSanciones y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre - I. \nConductores, son independientes de las previstas en los numerales 1.3 y 1.5 por \nacumulación de puntos. La acumulación de puntos no eximirá al titular de la licencia de \ncumplir con la sanción que corresponda a la infracción cometida. \n \n1.12. En todos los casos y adicionalmente al cumplimiento del período de \nsuspensión, para el levantamiento de la medida, el conductor tendrá qu…"
+    },
+    {
+     "pregunta": "Según la calificación de las infracciones de tránsito para efectos de las sanciones, ¿cuáles son las categorías en las que se clasifican?",
+     "opciones": [
+      "Leves, Graves y Muy Graves",
+      "Leves, Moderadas y Graves",
+      "Menores, Mayores y Críticas",
+      "Simples, Complejas y Graves"
+     ],
+     "correcta": 0,
+     "explicacion": "El artículo indica explícitamente que las infracciones de tránsito se califican como Leves (L), Graves (G), y Muy Graves (MG).",
+     "articulo": "Artículo 313",
+     "fuente": "reglamento.pdf",
+     "pagina": 81,
+     "fragmento": "el Cuadro de Tipificación, \nSanciones y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre - I. \nConductores, son independientes de las previstas en los numerales 1.3 y 1.5 por \nacumulación de puntos. La acumulación de puntos no eximirá al titular de la licencia de \ncumplir con la sanción que corresponda a la infracción cometida. \n \n1.12. En todos los casos y adicionalmente al cumplimiento del período de \nsuspensión, para el levantamiento de la medida, el conductor tendrá qu…"
+    },
+    {
+     "pregunta": "¿Cómo se inicia formalmente el procedimiento administrativo de sanción al peatón?",
+     "opciones": [
+      "Con la entrega de la copia de la papeleta de infracción al peatón",
+      "Mediante una notificación escrita enviada al domicilio",
+      "A través de una citación policial en un plazo de cinco días",
+      "Mediante la retención temporal del documento de identidad"
+     ],
+     "correcta": 0,
+     "explicacion": "El procedimiento administrativo de sanción al peatón se inicia con la entrega de la copia de la papeleta de infracción al peatón.",
+     "articulo": "Artículo 313",
+     "fuente": "reglamento.pdf",
+     "pagina": 81,
+     "fragmento": "el Cuadro de Tipificación, \nSanciones y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre - I. \nConductores, son independientes de las previstas en los numerales 1.3 y 1.5 por \nacumulación de puntos. La acumulación de puntos no eximirá al titular de la licencia de \ncumplir con la sanción que corresponda a la infracción cometida. \n \n1.12. En todos los casos y adicionalmente al cumplimiento del período de \nsuspensión, para el levantamiento de la medida, el conductor tendrá qu…"
+    },
+    {
+     "pregunta": "¿Qué ocurre en el procedimiento sancionador si la persona intervenida se niega a recibir o firmar la papeleta de infracción?",
+     "opciones": [
+      "Se anula el procedimiento automáticamente",
+      "Se tendrá por notificada",
+      "Se requiere la presencia de dos testigos para validar la intervención",
+      "Se incrementa la sanción en un cincuenta por ciento"
+     ],
+     "correcta": 1,
+     "explicacion": "El texto señala que en los casos en que la persona intervenida se niegue a recibirla o firmarla, se tendrá por notificada.",
+     "articulo": "Artículo 313",
+     "fuente": "reglamento.pdf",
+     "pagina": 81,
+     "fragmento": "el Cuadro de Tipificación, \nSanciones y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre - I. \nConductores, son independientes de las previstas en los numerales 1.3 y 1.5 por \nacumulación de puntos. La acumulación de puntos no eximirá al titular de la licencia de \ncumplir con la sanción que corresponda a la infracción cometida. \n \n1.12. En todos los casos y adicionalmente al cumplimiento del período de \nsuspensión, para el levantamiento de la medida, el conductor tendrá qu…"
+    },
+    {
+     "pregunta": "¿Cuál es la medida preventiva aplicable a la infracción tipificada como M. 42 (conducir un vehículo de la categoría L5 sin certificado de aprobación de inspección técnica vehicular)?",
+     "opciones": [
+      "Suspensión de la licencia",
+      "Internamiento del Vehículo",
+      "Retención del vehículo",
+      "Remoción del vehículo"
+     ],
+     "correcta": 1,
+     "explicacion": "El cuadro detalla que para la infracción M.42 la medida preventiva correspondiente es el internamiento del vehículo.",
+     "articulo": "Artículo 313",
+     "fuente": "reglamento.pdf",
+     "pagina": 81,
+     "fragmento": "el Cuadro de Tipificación, \nSanciones y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre - I. \nConductores, son independientes de las previstas en los numerales 1.3 y 1.5 por \nacumulación de puntos. La acumulación de puntos no eximirá al titular de la licencia de \ncumplir con la sanción que corresponda a la infracción cometida. \n \n1.12. En todos los casos y adicionalmente al cumplimiento del período de \nsuspensión, para el levantamiento de la medida, el conductor tendrá qu…"
+    },
+    {
+     "pregunta": "¿Cuál es la medida preventiva aplicable a la infracción M. 44 por obstruir la ciclovía?",
+     "opciones": [
+      "Remoción del vehículo",
+      "Retención del vehículo",
+      "Ninguna medida preventiva",
+      "Internamiento del vehículo"
+     ],
+     "correcta": 1,
+     "explicacion": "El fragmento del Artículo 339 especifica que para la infracción M. 44 (Obstruir la ciclovía), la medida preventiva correspondiente es la retención del vehículo.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "osiciones de la autoridad \ncompetente para la restricción \nde acceso a las vías \nMuy grave Multa 1.5 UIT e \ninhabilitación para \nobtener licencia de \nconducir por un \n(1) año \nRemoción del \nvehículo \nPropietario \nM. 42 Conducir un vehículo de la \ncategoría L5 de la clasificación \nvehicular, que no cuente con \nel certificado de aprobación de \ninspección técnica vehicular \nMuy grave Multa 5% UIT Internamiento del \nVehículo \nPropietario \nM. 43 No respetar el derecho \npreferente de paso del/de la \nc…"
+    },
+    {
+     "pregunta": "Según el Sistema de Control de Licencias de Conducir por Puntos, ¿cuál es el plazo de vigencia de los puntos generados por cada infracción?",
+     "opciones": [
+      "24 meses",
+      "18 meses",
+      "12 meses",
+      "36 meses"
+     ],
+     "correcta": 0,
+     "explicacion": "El Artículo 313 establece que los puntos generados por cada infracción tendrán una vigencia de 24 meses contados a partir de la fecha en que quede firme la sanción.",
+     "articulo": "Artículo 339",
+     "fuente": "reglamento.pdf",
+     "pagina": 99,
+     "fragmento": "osiciones de la autoridad \ncompetente para la restricción \nde acceso a las vías \nMuy grave Multa 1.5 UIT e \ninhabilitación para \nobtener licencia de \nconducir por un \n(1) año \nRemoción del \nvehículo \nPropietario \nM. 42 Conducir un vehículo de la \ncategoría L5 de la clasificación \nvehicular, que no cuente con \nel certificado de aprobación de \ninspección técnica vehicular \nMuy grave Multa 5% UIT Internamiento del \nVehículo \nPropietario \nM. 43 No respetar el derecho \npreferente de paso del/de la \nc…"
+    }
+   ]
+  }
+ }
+}

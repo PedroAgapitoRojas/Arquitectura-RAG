@@ -1,0 +1,19 @@
+[
+  {"pregunta": "¿Quién tiene la preferencia en una rotonda?", "articulo_esperado": "Artículo 181"},
+  {"pregunta": "¿Cuándo debo usar las luces del vehículo?", "articulo_esperado": "Artículo 153"},
+  {"pregunta": "¿Es obligatorio el cinturón de seguridad?", "articulo_esperado": "Artículo 85"},
+  {"pregunta": "¿Puedo adelantar en una curva?", "articulo_esperado": "Artículo 171"},
+  {"pregunta": "¿Cuál es la velocidad máxima en zona urbana?", "articulo_esperado": "Artículo 162"},
+  {"pregunta": "¿Qué dice el reglamento sobre conducir en estado de ebriedad?", "articulo_esperado": ["Artículo 88", "Artículo 307"]},
+  {"pregunta": "¿Qué debo hacer ante un semáforo en luz roja?", "articulo_esperado": "Artículo 49"},
+  {"pregunta": "¿Dónde está prohibido estacionar?", "articulo_esperado": "Artículo 215"},
+  {"pregunta": "¿Qué documentos debo portar al conducir?", "articulo_esperado": ["Artículo 91", "Artículo 261"]},
+  {"pregunta": "¿Cómo se cede el paso a un peatón?", "articulo_esperado": ["Artículo 186", "Artículo 63"]},
+  {"pregunta": "¿Cuándo se puede usar la bocina?", "articulo_esperado": "Artículo 98"},
+  {"pregunta": "¿Puedo pasarme la luz roja?", "articulo_esperado": "Artículo 49"},
+  {"pregunta": "¿Qué pasa si manejo borracho?", "articulo_esperado": ["Artículo 88", "Artículo 307"]},
+  {"pregunta": "¿Qué tan rápido puedo ir dentro de la ciudad?", "articulo_esperado": "Artículo 162"},
+  {"pregunta": "¿Quién ganó el último mundial de fútbol?", "articulo_esperado": null},
+  {"pregunta": "¿Cómo preparo ceviche?", "articulo_esperado": null},
+  {"pregunta": "¿Cuál es la capital de Francia?", "articulo_esperado": null}
+]

@@ -1,0 +1,29 @@
+from app import rag
+
+
+def clasificar(texto):
+    return rag.clasificar(rag.normalizar(texto))
+
+
+def test_pedir_aprender_sin_tema_ofrece_la_ruta():
+    assert clasificar("Hola, quiero aprender reglas de tránsito, ¿puedes enseñarme?")[0] == "ruta"
+    assert clasificar("no sé por dónde empezar")[0] == "ruta"
+    assert clasificar("Quiero aprender desde cero")[0] == "ruta"
+
+
+def test_pedir_un_tema_da_leccion():
+    intencion, modulo = clasificar("Enséñame: Límites de velocidad")
+    assert intencion == "leccion" and modulo["titulo"] == "Límites de velocidad"
+    assert clasificar("quiero aprender sobre rotondas")[1]["titulo"] == "Preferencia de paso y rotondas"
+
+
+def test_cada_tema_de_la_ruta_se_reconoce_por_su_titulo():
+    for modulo in rag.RUTA:
+        intencion, encontrado = clasificar(f"Enséñame: {modulo['titulo']}")
+        assert intencion == "leccion" and encontrado is modulo
+
+
+def test_preguntas_normales_siguen_siendo_consultas():
+    for q in ["¿Cuándo debo usar las luces?", "¿Qué clases de licencia existen?",
+              "¿Cómo se cede el paso a un peatón?", "¿Dónde está prohibido estacionar?", "hola", "gracias"]:
+        assert clasificar(q)[0] == "consulta", q

@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+chromadb
+google-genai
+pypdf
+python-dotenv
+pydantic-settings
+pytest

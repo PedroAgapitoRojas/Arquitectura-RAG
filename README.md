@@ -7,7 +7,7 @@ Asistente web que responde consultas sobre el **Reglamento Nacional de Tránsito
 ![Captura del chat](docs/screenshots/Simulacros.png)
 ![Captura del chat](docs/screenshots/Aprendizaje.png)
 
-> ⚠️ **Aviso:** herramienta informativa y educativa. Responde con base en el texto cargado (descargado el [COMPLETAR: fecha]), que puede no reflejar la norma vigente. No reemplaza asesoría legal. No la uses mientras conduces.
+> ⚠️ **Aviso:** herramienta informativa y educativa. Responde con base en el texto cargado, que puede no reflejar la norma vigente. No reemplaza asesoría legal. No la uses mientras conduces.
 
 ## Qué lo diferencia de un chat genérico
 
@@ -50,8 +50,8 @@ Python 3.11 · FastAPI · Uvicorn · ChromaDB · Google Gemini (`google-genai`) 
 ### 1. Preparar el entorno
 
 ```bat
-git clone https://github.com/[COMPLETAR: usuario]/[COMPLETAR: repo].git
-cd [COMPLETAR: repo]
+git clone https://github.com/PedroAgapitoRojas/Arquitectura-RAG
+cd https://github.com/PedroAgapitoRojas/Arquitectura-RAG
 conda env create -f environment.yml
 conda activate rag-normativa
 copy .env.example .env
@@ -66,7 +66,7 @@ GENERATION_MODEL=gemini-3.5-flash-lite
 
 ### 2. Cargar el reglamento
 
-El PDF usado está en `data/raw/reglamento.pdf` (fuente: [COMPLETAR: enlace oficial], descargado el [COMPLETAR: fecha]). Para construir la base vectorial:
+El PDF usado está en `data/raw/reglamento.pdf`  Para construir la base vectorial:
 
 ```bat
 python -m scripts.ingest
